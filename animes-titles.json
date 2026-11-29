@@ -519478,6 +519478,11 @@
         "text": "Am I Actually the Strongest?"
       },
       {
+        "lang": "pl",
+        "type": "syn",
+        "text": "Czy serio jestem najsilniejszy?"
+      },
+      {
         "lang": "pt-BR",
         "type": "official",
         "text": "É Sério Que Eu Sou o Mais Forte?"
@@ -573478,6 +573483,11 @@
         "text": "The Apothecary Diaries (2026)"
       },
       {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "药屋少女的呢喃 第三季"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "薬屋のひとりごと (2026)"
@@ -575496,6 +575506,11 @@
         "lang": "x-jat",
         "type": "main",
         "text": "Paris ni Saku Etoile"
+      },
+      {
+        "lang": "x-unk",
+        "type": "syn",
+        "text": "Samurai Ballerina - L’étoile de Paris en fleur -"
       },
       {
         "lang": "ja",
@@ -597601,6 +597616,26 @@
         "lang": "ja",
         "type": "official",
         "text": "オタク友達とのセックスは最高に気持ちいい THE ANIMATION"
+      }
+    ]
+  },
+  {
+    "aid": "20576",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Allure of the Warring Goddess"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Ao Feng"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "傲风"
       }
     ]
   }
