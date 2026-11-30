@@ -554323,6 +554323,11 @@
         "text": "Mikadono Sanshimai wa Angai, Choroi."
       },
       {
+        "lang": "x-unk",
+        "type": "short",
+        "text": "MikaShimai"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "帝乃三姉妹は案外, チョロい."
@@ -597629,13 +597634,38 @@
       },
       {
         "lang": "x-zht",
-        "type": "main",
+        "type": "syn",
         "text": "Ao Feng"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Aofeng"
       },
       {
         "lang": "zh-Hans",
         "type": "official",
         "text": "傲风"
+      }
+    ]
+  },
+  {
+    "aid": "20577",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Umineko no Naku Koro ni (Shinsaku Animation)"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Umineko: When They Cry (New Animation)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "うみねこのなく頃に (新作アニメーション)"
       }
     ]
   }
