@@ -249143,11 +249143,6 @@
         "text": "Evangelion 3.0"
       },
       {
-        "lang": "de",
-        "type": "official",
-        "text": "Evangelion 3.33: You can (not) redo"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Evangelion Shin Gekijouban: Q"
@@ -249163,7 +249158,7 @@
         "text": "Evangelion: 3.0 (Nie) możesz powtórzyć."
       },
       {
-        "lang": "en",
+        "lang": "it",
         "type": "official",
         "text": "Evangelion: 3.0 You Can (Not) Redo"
       },
@@ -249173,7 +249168,7 @@
         "text": "Evangelion: 3.0 You Can (Not) Redo"
       },
       {
-        "lang": "it",
+        "lang": "en",
         "type": "official",
         "text": "Evangelion: 3.0 You Can (Not) Redo"
       },
@@ -249181,6 +249176,11 @@
         "lang": "en",
         "type": "syn",
         "text": "Evangelion: 3.0 You Can (Not) Redo."
+      },
+      {
+        "lang": "de",
+        "type": "official",
+        "text": "Evangelion: 3.33 - You can (not) redo"
       },
       {
         "lang": "pl",
@@ -259750,7 +259750,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Ore wa Kanojo o Shinjiteru!"
+        "text": "Ore wa Kanojo o Shinjiteru! Second Virgin"
       },
       {
         "lang": "ko",
@@ -448735,7 +448735,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Naedoko Demon`s Ground"
+        "text": "Naedoko Demon`s Ground: Naraku no Harami Hime"
       },
       {
         "lang": "ko",
@@ -448745,7 +448745,7 @@
       {
         "lang": "ja",
         "type": "official",
-        "text": "苗床デモンズグラウンド"
+        "text": "苗床デモンズグラウンド～奈落の孕姫～"
       }
     ]
   },
@@ -514593,9 +514593,9 @@
         "text": "Mononoke — film: Zjawa w deszczu"
       },
       {
-        "lang": "en",
+        "lang": "nl",
         "type": "official",
-        "text": "Mononoke The Movie"
+        "text": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
         "lang": "my",
@@ -514613,17 +514613,17 @@
         "text": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Mononoke The Movie: The Phantom in the Rain"
+      },
+      {
         "lang": "da",
         "type": "official",
         "text": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
         "lang": "tr",
-        "type": "official",
-        "text": "Mononoke The Movie: The Phantom in the Rain"
-      },
-      {
-        "lang": "nl",
         "type": "official",
         "text": "Mononoke The Movie: The Phantom in the Rain"
       },
@@ -528088,12 +528088,12 @@
     "aid": "17878",
     "titles": [
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "¡Sobreviviré a base de pociones!"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "¡Sobreviviré a base de pociones!"
       },
@@ -528126,6 +528126,11 @@
         "lang": "x-jat",
         "type": "syn",
         "text": "Potiondanomi de Ikinobimasu!"
+      },
+      {
+        "lang": "pl",
+        "type": "syn",
+        "text": "Przeżyję dzięki miksturom!"
       },
       {
         "lang": "de",
@@ -587489,7 +587494,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "A Boy with Gundam"
       },
       {
@@ -597666,6 +597671,36 @@
         "lang": "ja",
         "type": "official",
         "text": "うみねこのなく頃に (新作アニメーション)"
+      }
+    ]
+  },
+  {
+    "aid": "20578",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Celestial Above All 2"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Celestial Above All 2nd Season"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Celestial Above All Season 2"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Ling Tian Du Zun Di Er Ji"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "凌天独尊 第二季"
       }
     ]
   }
