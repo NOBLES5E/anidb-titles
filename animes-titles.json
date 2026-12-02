@@ -148564,13 +148564,13 @@
       },
       {
         "lang": "x-jat",
-        "type": "main",
-        "text": "Rinkan Gakuen"
+        "type": "card",
+        "text": "Rinkan Gakuen: \"Yamete! ...Okaasan, Minaide!\""
       },
       {
         "lang": "x-jat",
-        "type": "card",
-        "text": "Rinkan Gakuen: \"Yamete! ...Okaasan, Minaide!\""
+        "type": "main",
+        "text": "Rinkan Gakuen: Shojo to Jukuzuma no Misao o Fuminijire!"
       },
       {
         "lang": "ko",
@@ -148579,13 +148579,13 @@
       },
       {
         "lang": "ja",
-        "type": "official",
-        "text": "輪奸学園"
+        "type": "card",
+        "text": "輪奸学園 「やめてっ! ...お母さん, 見ないで!」"
       },
       {
         "lang": "ja",
-        "type": "card",
-        "text": "輪奸学園 「やめてっ! ...お母さん, 見ないで!」"
+        "type": "official",
+        "text": "輪奸学園 処女と熟妻の操を踏みにじれ!"
       },
       {
         "lang": "zh-Hans",
@@ -375809,7 +375809,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Boro the Caterpillar"
       },
       {
@@ -402205,7 +402205,7 @@
       {
         "lang": "en",
         "type": "syn",
-        "text": "Fighter of the Destiny SS1"
+        "text": "Fighter of the Destiny S1"
       },
       {
         "lang": "pt",
@@ -536499,7 +536499,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "I`ll Become a Villainess Who Goes Down in History"
       },
       {
@@ -536573,13 +536573,13 @@
     "aid": "18156",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Sengoku Youko"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Sengoku Youko"
       },
       {
@@ -580398,14 +580398,14 @@
     "aid": "19733",
     "titles": [
       {
-        "lang": "en",
+        "lang": "x-jat",
         "type": "main",
-        "text": "BanG Dream! It`s MyGO!!!!! Movie"
+        "text": "Gekijouban Bang Dream! It`s MyGo!!!!!"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "劇場版 バンドリ！It`s MyGO!!!!!"
+        "text": "劇場版 BanG Dream! It`s MyGO!!!!!"
       }
     ]
   },
@@ -595768,6 +595768,11 @@
     "aid": "20476",
     "titles": [
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Supreme of All Realms"
+      },
+      {
         "lang": "x-zht",
         "type": "main",
         "text": "Wan Jie Zhizun"
@@ -595783,9 +595788,19 @@
     "aid": "20477",
     "titles": [
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Supreme of All Realms (2023)"
+      },
+      {
         "lang": "x-zht",
         "type": "main",
         "text": "Wan Jie Zhizun Di Er Ji"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "万界至尊 第三季"
       },
       {
         "lang": "zh-Hans",
@@ -596494,6 +596509,11 @@
     "titles": [
       {
         "lang": "x-zht",
+        "type": "syn",
+        "text": "Luo Xiao Hei Zhanji (2026)"
+      },
+      {
+        "lang": "x-zht",
         "type": "main",
         "text": "Luo Xiaohei Zhanji (2026)"
       },
@@ -596501,6 +596521,11 @@
         "lang": "x-jat",
         "type": "syn",
         "text": "Luo Xiaohei Zhanji: Xueqian Pian"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Legend of Luoxiaohei Preschool Arc"
       },
       {
         "lang": "zh-Hans",
@@ -596583,13 +596608,13 @@
     "aid": "20521",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Spirit Circle"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Spirit Circle"
       },
       {
@@ -597363,12 +597388,12 @@
         "text": "Shouzen"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "ja",
         "type": "official",
         "text": "尚善"
       },
       {
-        "lang": "ja",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "尚善"
       }
@@ -597690,6 +597715,11 @@
       {
         "lang": "en",
         "type": "syn",
+        "text": "Celestial Above All S2"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
         "text": "Celestial Above All Season 2"
       },
       {
@@ -597701,6 +597731,46 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "凌天独尊 第二季"
+      }
+    ]
+  },
+  {
+    "aid": "20579",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Detective Conan: The Two Great Detectives"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Meitantei Conan: Futari no Sherlock"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "名探偵コナン ふたりの名探偵"
+      }
+    ]
+  },
+  {
+    "aid": "20580",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Kaette Kita Gegege no Kitarou: Hyaku Ichi Monogatari"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Return of Spooky Kitarou: The 101st Tale"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "帰ってきたゲゲゲの鬼太郎 百壱物語"
       }
     ]
   }
