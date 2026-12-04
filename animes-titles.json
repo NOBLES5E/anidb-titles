@@ -160009,7 +160009,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "House Hunting"
       },
       {
@@ -160044,7 +160044,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The Day I Bought a Star"
       },
       {
@@ -180375,7 +180375,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Jinzou Konchuu Kabutoborg VxV"
+        "text": "Jinzou Konchuu Kabutoborg Victory x Victory"
       },
       {
         "lang": "x-jat",
@@ -180395,7 +180395,7 @@
       {
         "lang": "ja",
         "type": "official",
-        "text": "人造昆虫カブトボーグ VxV"
+        "text": "人造昆虫カブトボーグ V×V"
       }
     ]
   },
@@ -257348,12 +257348,12 @@
         "text": "Electromagnetic Wave Woman and Adolescent Man"
       },
       {
-        "lang": "es-419",
+        "lang": "en",
         "type": "official",
         "text": "Ground Control to Psychoelectric Girl"
       },
       {
-        "lang": "en",
+        "lang": "es-419",
         "type": "official",
         "text": "Ground Control to Psychoelectric Girl"
       },
@@ -257412,11 +257412,6 @@
   {
     "aid": "7904",
     "titles": [
-      {
-        "lang": "x-jat",
-        "type": "short",
-        "text": "dacapo (2010)"
-      },
       {
         "lang": "x-jat",
         "type": "main",
@@ -294560,7 +294555,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Gogo no Kouchou: Junai Mellow yori"
+        "text": "Gogo no Kouchou: Jun`ai Mellow yori"
       },
       {
         "lang": "ru",
@@ -295849,7 +295844,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Treasure Hunting"
       },
       {
@@ -299455,7 +299450,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Soushi Souai: Junai Mellow yori"
+        "text": "Soushi Souai: Jun`ai Mellow yori"
       },
       {
         "lang": "ko",
@@ -402645,7 +402640,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Gekijouban Katsugeki/Touken Ranbu"
+        "text": "Gekijouban Katsugeki: Touken Ranbu"
       },
       {
         "lang": "x-jat",
@@ -502740,7 +502735,7 @@
       {
         "lang": "en",
         "type": "syn",
-        "text": "Youths and Golden Coffin 2"
+        "text": "Youths and Golden Coffin 2 Part 2"
       },
       {
         "lang": "zh-Hans",
@@ -524838,7 +524833,7 @@
         "text": "リー探偵事務所"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "鯉氏偵探事務所"
       },
@@ -541866,21 +541861,6 @@
         "lang": "zh-Hant",
         "type": "official",
         "text": "妖怪學校的菜鳥老師"
-      }
-    ]
-  },
-  {
-    "aid": "18322",
-    "titles": [
-      {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Yakin Byoutou Kranke"
-      },
-      {
-        "lang": "ja",
-        "type": "official",
-        "text": "夜勤病棟 Ｋｒａｎｋｅ"
       }
     ]
   },
@@ -578075,11 +578055,6 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Tetsuryo! Meet with Tetsudou Musume"
-      },
-      {
-        "lang": "x-jat",
-        "type": "syn",
         "text": "Tetsuryou! Meet with Tetsudou Musume"
       },
       {
@@ -593218,11 +593193,6 @@
         "text": "Spiritual Realm Walker"
       },
       {
-        "lang": "en",
-        "type": "syn",
-        "text": "The Spirealm Voyager"
-      },
-      {
         "lang": "zh-Hans",
         "type": "official",
         "text": "灵境行者"
@@ -597771,6 +597741,61 @@
         "lang": "ja",
         "type": "official",
         "text": "帰ってきたゲゲゲの鬼太郎 百壱物語"
+      }
+    ]
+  },
+  {
+    "aid": "20581",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Wei Jiang: Xiangfu Qi Xin"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "维将 第2季"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "维将-降伏其心"
+      }
+    ]
+  },
+  {
+    "aid": "20582",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Eikyuu Shimei Onegaishimasu!"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Make It an Eternity"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "永久指名おねがいします!"
+      }
+    ]
+  },
+  {
+    "aid": "20583",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi Sugiru\" to Omotte Iru"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "声がだせない少女は『彼女が優しすぎる』と思っている"
       }
     ]
   }
