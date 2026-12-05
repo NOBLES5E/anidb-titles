@@ -160069,6 +160069,11 @@
       },
       {
         "lang": "en",
+        "type": "official",
+        "text": "Mon Mon the Water Spider"
+      },
+      {
+        "lang": "en",
         "type": "syn",
         "text": "Water Spider Monmon"
       },
@@ -307303,13 +307308,13 @@
         "text": "wa2"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "White Album 2"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "White Album 2"
       },
       {
@@ -307391,6 +307396,11 @@
         "lang": "de",
         "type": "official",
         "text": "Attack on Titan OAD"
+      },
+      {
+        "lang": "fr",
+        "type": "official",
+        "text": "L`Attaque des Titans (OAD)"
       },
       {
         "lang": "x-jat",
@@ -544830,26 +544840,6 @@
     ]
   },
   {
-    "aid": "18430",
-    "titles": [
-      {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Hellsing: The Dawn"
-      }
-    ]
-  },
-  {
-    "aid": "18431",
-    "titles": [
-      {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Hellsing Ultimate Abridged"
-      }
-    ]
-  },
-  {
     "aid": "18432",
     "titles": [
       {
@@ -550320,16 +550310,6 @@
     ]
   },
   {
-    "aid": "18601",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "sisters the last day of summer haruka"
-      }
-    ]
-  },
-  {
     "aid": "18602",
     "titles": [
       {
@@ -550343,13 +550323,13 @@
         "text": "Arknights: Enshin Shomei"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Arknights: Rise from Ember"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Arknights: Rise from Ember"
       },
       {
@@ -559276,6 +559256,11 @@
         "lang": "ja",
         "type": "official",
         "text": "劇場版 僕の心のヤバイやつ"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "劇場版 我內心的糟糕念頭"
       }
     ]
   },
@@ -559933,13 +559918,13 @@
         "text": "육정"
       },
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "zh-Hans",
+        "type": "syn",
         "text": "育精"
       },
       {
-        "lang": "zh-Hans",
-        "type": "syn",
+        "lang": "ja",
+        "type": "official",
         "text": "育精"
       }
     ]
@@ -560103,13 +560088,13 @@
         "text": "Ji Yao Lu: Qicheng Pian"
       },
       {
-        "lang": "pt-BR",
-        "type": "syn",
+        "lang": "pt",
+        "type": "official",
         "text": "Outra Jornada ao Oeste"
       },
       {
-        "lang": "pt",
-        "type": "official",
+        "lang": "pt-BR",
+        "type": "syn",
         "text": "Outra Jornada ao Oeste"
       },
       {
@@ -560653,13 +560638,13 @@
     "aid": "18937",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Blade & Bastard"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Blade & Bastard"
       },
       {
@@ -560708,12 +560693,12 @@
         "text": "Aku Bangsawan Korup di Kekaisaran Antargalaksi"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "I`m the Evil Lord of an Intergalactic Empire!"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "I`m the Evil Lord of an Intergalactic Empire!"
       },
@@ -561795,23 +561780,13 @@
     ]
   },
   {
-    "aid": "18983",
-    "titles": [
-      {
-        "lang": "x-zht",
-        "type": "main",
-        "text": "Bai She: Fusheng"
-      },
-      {
-        "lang": "zh-Hans",
-        "type": "official",
-        "text": "白蛇：浮生"
-      }
-    ]
-  },
-  {
     "aid": "18984",
     "titles": [
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Sakamoto Days (2025)"
+      },
       {
         "lang": "x-jat",
         "type": "main",
@@ -561821,11 +561796,6 @@
         "lang": "ja",
         "type": "official",
         "text": "SAKAMOTO DAYS (2025)"
-      },
-      {
-        "lang": "en",
-        "type": "official",
-        "text": "Sakamoto Days (2025)"
       },
       {
         "lang": "en",
@@ -561973,12 +561943,12 @@
         "text": "Dekin no Mogura"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Dekin no Mogura: The Earthbound Mole"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Dekin no Mogura: The Earthbound Mole"
       },
@@ -562178,13 +562148,13 @@
         "text": "肥宅勇者"
       },
       {
-        "lang": "zh-Hans",
-        "type": "syn",
+        "lang": "zh-Hant",
+        "type": "official",
         "text": "醜男真戰士"
       },
       {
-        "lang": "zh-Hant",
-        "type": "official",
+        "lang": "zh-Hans",
+        "type": "syn",
         "text": "醜男真戰士"
       }
     ]
@@ -562388,12 +562358,12 @@
         "text": "1-punkan"
       },
       {
-        "lang": "pt-BR",
+        "lang": "pt",
         "type": "official",
         "text": "A Regra Secreta da Casa Compartilhada"
       },
       {
-        "lang": "pt",
+        "lang": "pt-BR",
         "type": "official",
         "text": "A Regra Secreta da Casa Compartilhada"
       },
@@ -562423,14 +562393,14 @@
         "text": "Cat`s Eye – Ein Supertrio"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Cat`s Eye (2025)"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "CAT`S EYE (2025)"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Cat`s Eye (2025)"
       },
       {
         "lang": "en",
@@ -562593,12 +562563,12 @@
         "text": "正相反的你与我"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "相反的你和我"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "相反的你和我"
       }
@@ -562643,7 +562613,7 @@
         "text": "Śledztwa do kolacji"
       },
       {
-        "lang": "de",
+        "lang": "it",
         "type": "official",
         "text": "The After-Dinner Mysteries"
       },
@@ -562653,7 +562623,7 @@
         "text": "The After-Dinner Mysteries"
       },
       {
-        "lang": "it",
+        "lang": "de",
         "type": "official",
         "text": "The After-Dinner Mysteries"
       },
@@ -562858,12 +562828,12 @@
         "text": "Uchuujin Muumuu"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "外星人姆姆"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "外星人姆姆"
       },
@@ -562948,9 +562918,9 @@
     "aid": "19022",
     "titles": [
       {
-        "lang": "ja",
+        "lang": "en",
         "type": "official",
-        "text": "GNOSIA"
+        "text": "Gnosia"
       },
       {
         "lang": "x-jat",
@@ -562958,9 +562928,9 @@
         "text": "Gnosia"
       },
       {
-        "lang": "en",
+        "lang": "ja",
         "type": "official",
-        "text": "Gnosia"
+        "text": "GNOSIA"
       },
       {
         "lang": "ja",
@@ -563063,13 +563033,13 @@
         "text": "Kidou Senshi Gundam GQuuuuuuX"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "pt",
+        "type": "official",
         "text": "Mobile Suit Gundam GQuuuuuuX"
       },
       {
-        "lang": "pt",
-        "type": "official",
+        "lang": "en",
+        "type": "syn",
         "text": "Mobile Suit Gundam GQuuuuuuX"
       },
       {
@@ -563608,12 +563578,12 @@
         "text": "シャンピニオンの魔女"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "蘑菇魔女"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "蘑菇魔女"
       }
@@ -563633,13 +563603,13 @@
         "text": "2.5次元の誘惑 2"
       },
       {
-        "lang": "pt-BR",
-        "type": "syn",
+        "lang": "pt",
+        "type": "official",
         "text": "Ririsa, Uma Garota em 2.5D 2"
       },
       {
-        "lang": "pt",
-        "type": "official",
+        "lang": "pt-BR",
+        "type": "syn",
         "text": "Ririsa, Uma Garota em 2.5D 2"
       }
     ]
@@ -563993,13 +563963,13 @@
     "aid": "19060",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Dan Da Dan (2025)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Dan Da Dan (2025)"
       },
       {
@@ -564283,13 +564253,13 @@
     "aid": "19071",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "MF Ghost 3rd Season"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "MF Ghost 3rd Season"
       },
       {
@@ -564348,12 +564318,12 @@
         "text": "Hateshinaki Scarlet"
       },
       {
-        "lang": "en",
+        "lang": "pl",
         "type": "official",
         "text": "Scarlet"
       },
       {
-        "lang": "pl",
+        "lang": "en",
         "type": "official",
         "text": "Scarlet"
       },
@@ -564533,12 +564503,12 @@
         "text": "Bleach: Sennen Kessen-hen - Kashin-tan"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Bleach: Thousand-Year Blood War - The Calamity"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Bleach: Thousand-Year Blood War - The Calamity"
       },
@@ -564818,7 +564788,7 @@
     "aid": "19089",
     "titles": [
       {
-        "lang": "en",
+        "lang": "pt",
         "type": "official",
         "text": "Beyblade Burst QuadStrike"
       },
@@ -564828,7 +564798,7 @@
         "text": "Beyblade Burst QuadStrike"
       },
       {
-        "lang": "pt",
+        "lang": "en",
         "type": "official",
         "text": "Beyblade Burst QuadStrike"
       },
@@ -564933,13 +564903,13 @@
     "aid": "19095",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "My Melody & Kuromi"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "My Melody & Kuromi"
       },
       {
@@ -566633,13 +566603,13 @@
     "aid": "19157",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Bocchi the Rock! 2"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Bocchi the Rock! 2"
       },
       {
@@ -567828,8 +567798,8 @@
     "aid": "19208",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "All You Need Is Kill"
       },
       {
@@ -567838,8 +567808,8 @@
         "text": "All You Need Is Kill"
       },
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "All You Need Is Kill"
       },
       {
@@ -567853,13 +567823,13 @@
     "aid": "19209",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Dead Account"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Dead Account"
       },
       {
@@ -568348,14 +568318,14 @@
     "aid": "19230",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Digimon Beatbreak"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "DIGIMON BEATBREAK"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Digimon Beatbreak"
       },
       {
         "lang": "en",
@@ -568903,13 +568873,13 @@
     "aid": "19260",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Medalist (2026)"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Medalist (2026)"
       },
       {
@@ -569843,13 +569813,13 @@
     "aid": "19300",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "Sunny"
       },
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Sunny"
       }
     ]
@@ -569998,12 +569968,12 @@
         "text": "Anche il consiglio studentesco cade in fallo!"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Even the Student Council Has Its Holes"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Even the Student Council Has Its Holes"
       },
@@ -570828,12 +570798,12 @@
         "text": "Lạc trong ánh sao"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "Lo que le falta a esta estrella"
       },
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "Lo que le falta a esta estrella"
       },
@@ -571620,7 +571590,12 @@
       {
         "lang": "x-zht",
         "type": "main",
-        "text": "Huangshen Lu Zhi Linglong Shan"
+        "text": "Huang Shen Lu Zhi Linglong Shan"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "The Ruins of Kunlun Linglong"
       },
       {
         "lang": "zh-Hans",
@@ -585348,6 +585323,11 @@
         "text": "しおあま"
       },
       {
+        "lang": "ja",
+        "type": "kana",
+        "text": "しおたいおうのさとうさんがおれにだけあまい"
+      },
+      {
         "lang": "zh-Hans",
         "type": "official",
         "text": "冷淡的佐藤同学只对我撒娇"
@@ -585408,12 +585388,12 @@
         "text": "バーテックスフォース"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "至高之力"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "至高之力"
       }
@@ -585903,14 +585883,14 @@
     "aid": "19982",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "KOKO"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Koko"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "KOKO"
       }
     ]
   },
@@ -586053,13 +586033,13 @@
     "aid": "19990",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "The Fable (2027)"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "The Fable (2027)"
       },
       {
@@ -586213,13 +586193,13 @@
     "aid": "19998",
     "titles": [
       {
-        "lang": "x-kot",
-        "type": "official",
+        "lang": "en",
+        "type": "main",
         "text": "Metal Cardbot"
       },
       {
-        "lang": "en",
-        "type": "main",
+        "lang": "x-kot",
+        "type": "official",
         "text": "Metal Cardbot"
       }
     ]
@@ -586263,12 +586243,12 @@
         "text": "Hyakki Yakoushou"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "ja",
         "type": "official",
         "text": "百鬼夜行抄"
       },
       {
-        "lang": "ja",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "百鬼夜行抄"
       },
@@ -597796,6 +597776,131 @@
         "lang": "ja",
         "type": "official",
         "text": "声がだせない少女は『彼女が優しすぎる』と思っている"
+      }
+    ]
+  },
+  {
+    "aid": "20584",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Evergreen"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "エバーグリーン"
+      }
+    ]
+  },
+  {
+    "aid": "20585",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Uchuu Senkan Yamato: Kanketsuhen Zero - Mugen Kouro"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "宇宙戦艦ヤマト 完結編ゼロ 無限航路"
+      }
+    ]
+  },
+  {
+    "aid": "20586",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Huang Shen Lu Zhi Sheng Long Yan"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "荒神录之升龙宴"
+      }
+    ]
+  },
+  {
+    "aid": "20587",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Isekai Doctor"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "高度に発達した医学は魔法と区別がつかない"
+      }
+    ]
+  },
+  {
+    "aid": "20588",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Esper Mami (2027)"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Mami the Psychic"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "エスパー魔美 (2027)"
+      }
+    ]
+  },
+  {
+    "aid": "20589",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Sotsugyou Album no Kanojo-tachi"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Heroines in My Graduation Albums"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "卒業アルバムの彼女たち"
+      }
+    ]
+  },
+  {
+    "aid": "20590",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Doom Breaker"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Toushin Tenseiki"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "闘神転生記"
       }
     ]
   }
