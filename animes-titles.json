@@ -142694,7 +142694,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Mei and the Baby Cat Bus"
       },
       {
@@ -485703,6 +485703,16 @@
         "text": "Given: Uragawa no Sonzai"
       },
       {
+        "lang": "x-unk",
+        "type": "syn",
+        "text": "https://www.imdb.com/title/tt17079046/"
+      },
+      {
+        "lang": "x-unk",
+        "type": "syn",
+        "text": "https://www.themoviedb.org/movie/1507294"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "ギヴン うらがわの存在"
@@ -486038,13 +486048,13 @@
     "aid": "16368",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "X-Buster"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "X-Buster"
       }
     ]
@@ -486128,11 +486138,6 @@
     "aid": "16373",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
-        "text": "High Card"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "High Card"
@@ -486141,6 +486146,11 @@
         "lang": "ja",
         "type": "official",
         "text": "HIGH CARD"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "High Card"
       },
       {
         "lang": "uk",
@@ -486268,14 +486278,14 @@
     "aid": "16377",
     "titles": [
       {
-        "lang": "es-419",
-        "type": "official",
-        "text": "Excepción"
-      },
-      {
         "lang": "es",
         "type": "official",
         "text": "excepción"
+      },
+      {
+        "lang": "es-419",
+        "type": "official",
+        "text": "Excepción"
       },
       {
         "lang": "ro",
@@ -597901,6 +597911,41 @@
         "lang": "ja",
         "type": "official",
         "text": "闘神転生記"
+      }
+    ]
+  },
+  {
+    "aid": "20591",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Dao Guiyi Xian"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Dao of the Bizarre Immortal"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Huo Wang"
+      },
+      {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Huowang"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "火旺"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "道诡异仙"
       }
     ]
   }
