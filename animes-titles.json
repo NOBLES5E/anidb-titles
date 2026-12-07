@@ -108058,6 +108058,11 @@
         "text": "La Pequeña Sirenita"
       },
       {
+        "lang": "fr",
+        "type": "official",
+        "text": "Marina, la Petite Sirène"
+      },
+      {
         "lang": "x-jat",
         "type": "short",
         "text": "ningyohime"
@@ -108853,13 +108858,13 @@
         "text": "Maxinger X"
       },
       {
-        "lang": "pt-BR",
-        "type": "official",
+        "lang": "pt",
+        "type": "syn",
         "text": "O Pirata do Espaço"
       },
       {
-        "lang": "pt",
-        "type": "syn",
+        "lang": "pt-BR",
+        "type": "official",
         "text": "O Pirata do Espaço"
       },
       {
@@ -569489,7 +569494,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Tenkaichi: The Greatest Warrior Under the Rising Sun"
       },
       {
@@ -581705,17 +581710,17 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Undead Unluck 2"
+        "text": "Undead Unluck (2028)"
       },
       {
         "lang": "en",
         "type": "syn",
-        "text": "Undead Unluck 2"
+        "text": "Undead Unluck (2028)"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "アンデッドアンラック 2"
+        "text": "アンデッドアンラック (2028)"
       }
     ]
   },
@@ -585854,7 +585859,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season"
       },
       {
@@ -596819,7 +596824,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Spy x Family (2027)"
       },
       {
@@ -597764,7 +597769,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Make It an Eternity"
       },
       {
@@ -597946,6 +597951,36 @@
         "lang": "zh-Hans",
         "type": "syn",
         "text": "道诡异仙"
+      }
+    ]
+  },
+  {
+    "aid": "20593",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Chopper`s (Season 2)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "CHOPPER`S (シーズン2)"
+      }
+    ]
+  },
+  {
+    "aid": "20594",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Takopii no Genzai:  Arigatou, Mata Ashita"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "タコピーの原罪 -ありがとう, また明日-"
       }
     ]
   }
