@@ -97423,6 +97423,11 @@
     "aid": "1934",
     "titles": [
       {
+        "lang": "es-419",
+        "type": "official",
+        "text": "El Super Lasser"
+      },
+      {
         "lang": "it",
         "type": "official",
         "text": "Laserion"
@@ -97533,13 +97538,13 @@
     "aid": "1937",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Kekkai"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Kekkai"
       },
       {
@@ -535358,6 +535363,11 @@
         "text": "Оказывается, можно стать волшебником, если хранить девственность до 30 лет"
       },
       {
+        "lang": "ja",
+        "type": "short",
+        "text": "チェリまほ"
+      },
+      {
         "lang": "zh-Hans",
         "type": "syn",
         "text": "到了30岁还是处男，似乎会变成魔法师"
@@ -592918,6 +592928,11 @@
         "text": "Ochiru Part Tsuma: Toshishita Otoko to no Jouji ni Oboreta Hate ni..."
       },
       {
+        "lang": "ko",
+        "type": "syn",
+        "text": "타락하는 알바 아내"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "堕ちるパート妻 年下男との情事に溺れた果てに..."
@@ -593141,6 +593156,11 @@
         "lang": "x-jat",
         "type": "main",
         "text": "Majime na Kimi ni Hamaru Karada The Animation"
+      },
+      {
+        "lang": "ko",
+        "type": "syn",
+        "text": "성실한 너에게 빠지는 육체"
       },
       {
         "lang": "ja",
@@ -594353,6 +594373,11 @@
         "text": "OVA お隣の贄"
       },
       {
+        "lang": "ko",
+        "type": "syn",
+        "text": "이웃집의 산제물"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "お隣の贄"
@@ -594693,13 +594718,13 @@
     "aid": "20426",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Liar Game 2"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Liar Game 2"
       },
       {
@@ -595443,13 +595468,13 @@
     "aid": "20460",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "The Boxer"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "The Boxer"
       },
       {
@@ -596803,14 +596828,14 @@
     "aid": "20534",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Paradox Live the Movie"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "Paradox Live THE MOVIE"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Paradox Live the Movie"
       }
     ]
   },
@@ -596818,13 +596843,13 @@
     "aid": "20535",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Spy x Family (2027)"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Spy x Family (2027)"
       },
       {
@@ -597981,6 +598006,26 @@
         "lang": "ja",
         "type": "official",
         "text": "タコピーの原罪 -ありがとう, また明日-"
+      }
+    ]
+  },
+  {
+    "aid": "20595",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Ling Cage: No Regrets"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Ling Long: Luozi Wu Hui"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "灵笼: 落子无悔"
       }
     ]
   }
