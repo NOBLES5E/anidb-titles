@@ -401153,6 +401153,11 @@
         "text": "Re:Zero - Starting Life in Another World (2018)"
       },
       {
+        "lang": "pl",
+        "type": "official",
+        "text": "Re:Zero - Życie w innym świecie od zera"
+      },
+      {
         "lang": "en",
         "type": "syn",
         "text": "Re:ZERO -Starting Life in Another World- OVAs"
@@ -425083,19 +425088,24 @@
         "text": "Nijuuseiki Denki Mokuroku: Eureka Evrika"
       },
       {
-        "lang": "de",
-        "type": "official",
+        "lang": "en",
+        "type": "syn",
         "text": "Sparks of Tomorrow"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "de",
+        "type": "official",
         "text": "Sparks of Tomorrow"
       },
       {
         "lang": "cs",
         "type": "official",
         "text": "Záblesky zítřka"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "二十世紀電氣目錄"
       },
       {
         "lang": "ja",
@@ -504324,6 +504334,11 @@
       },
       {
         "lang": "x-jat",
+        "type": "syn",
+        "text": "Soukyuu no Fafner Dead Aggressor - Behind the Line"
+      },
+      {
+        "lang": "x-jat",
         "type": "main",
         "text": "Soukyuu no Fafner: Behind the Line"
       },
@@ -504523,13 +504538,13 @@
     "aid": "17094",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "MF Ghost"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "MF Ghost"
       },
       {
@@ -514618,9 +514633,9 @@
         "text": "Mononoke — film: Zjawa w deszczu"
       },
       {
-        "lang": "nl",
+        "lang": "en",
         "type": "official",
-        "text": "Mononoke The Movie: The Phantom in the Rain"
+        "text": "Mononoke The Movie"
       },
       {
         "lang": "my",
@@ -514638,17 +514653,17 @@
         "text": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
-        "lang": "en",
-        "type": "official",
-        "text": "Mononoke The Movie: The Phantom in the Rain"
-      },
-      {
         "lang": "da",
         "type": "official",
         "text": "Mononoke The Movie: The Phantom in the Rain"
       },
       {
         "lang": "tr",
+        "type": "official",
+        "text": "Mononoke The Movie: The Phantom in the Rain"
+      },
+      {
+        "lang": "nl",
         "type": "official",
         "text": "Mononoke The Movie: The Phantom in the Rain"
       },
@@ -525771,6 +525786,11 @@
         "lang": "ja",
         "type": "official",
         "text": "乙女ゲー世界はモブに厳しい世界です2"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "女性向遊戲世界對路人角色很不友好 第二季"
       }
     ]
   },
@@ -537891,6 +537911,11 @@
         "lang": "ja",
         "type": "official",
         "text": "渡くんの××が崩壊寸前"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "渡同學的××瀕臨崩壞"
       },
       {
         "lang": "zh-Hans",
@@ -550955,12 +550980,12 @@
       {
         "lang": "ja",
         "type": "official",
-        "text": "Free Fire Daybreak"
+        "text": "Free Fire: Daybreak"
       },
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Free Fire Daybreak"
+        "text": "Free Fire: Daybreak"
       },
       {
         "lang": "ja",
@@ -554186,6 +554211,11 @@
         "lang": "ja",
         "type": "official",
         "text": "無職転生III ~異世界行ったら本気だす~"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "無職轉生～到了異世界就拿出真本事～第三季"
       }
     ]
   },
@@ -555740,6 +555770,11 @@
       {
         "lang": "zh-Hans",
         "type": "syn",
+        "text": "破爛千金被姊姊的原婚約者溺愛著"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
         "text": "破爛千金被姊姊的原婚約者溺愛著"
       },
       {
@@ -559246,6 +559281,11 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "杖与剑的魔剑谭 第二季"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "杖與劍的魔劍譚 Season 2"
       }
     ]
   },
@@ -559701,6 +559741,11 @@
         "lang": "en",
         "type": "syn",
         "text": "The Elusive Samurai Season 2"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "擅長逃跑的殿下 第二季"
       },
       {
         "lang": "zh-Hans",
@@ -563801,6 +563846,11 @@
         "lang": "ko",
         "type": "official",
         "text": "해골기사님은 지금 이세계 모험 중 Ⅱ"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "骸骨騎士大人異世界冒險中 第二季"
       },
       {
         "lang": "ja",
@@ -569461,6 +569511,11 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "春夏秋冬代行者 春之舞"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "春夏秋冬代行者 春之舞"
       }
     ]
   },
@@ -574118,12 +574173,12 @@
         "text": "Kusunoki`s Garden of Gods"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "楠木邸的神明庭院"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "楠木邸的神明庭院"
       },
@@ -574141,6 +574196,11 @@
         "lang": "x-jat",
         "type": "syn",
         "text": "Grow Up Show - Himawari no Circus-dan"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "Grow Up Show ～向日葵馬戲團～"
       },
       {
         "lang": "x-jat",
@@ -574193,13 +574253,13 @@
     "aid": "19477",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Snowball Earth"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Snowball Earth"
       },
       {
@@ -575798,6 +575858,11 @@
         "text": "LV999の村人"
       },
       {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "LV999的村民"
+      },
+      {
         "lang": "en",
         "type": "official",
         "text": "The Villager of Level 999"
@@ -576513,6 +576578,11 @@
         "text": "BanG Dream! ゆめ∞みた"
       },
       {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "BanG Dream！YUME∞MITA"
+      },
+      {
         "lang": "ja",
         "type": "syn",
         "text": "バンドリ! ゆめ∞みた"
@@ -576853,6 +576923,11 @@
         "text": "Clevatess II"
       },
       {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou"
@@ -576943,13 +577018,13 @@
     "aid": "19584",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Dan Da Dan (2027)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Dan Da Dan (2027)"
       },
       {
@@ -577403,6 +577478,11 @@
         "text": "Grand Blue Season 3"
       },
       {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "GRAND BLUE 碧藍之海 3"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "ぐらんぶる Season 3"
@@ -577593,6 +577673,11 @@
     "aid": "19613",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Re:Monster 2"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Re:Monster 2"
@@ -577600,11 +577685,6 @@
       {
         "lang": "ja",
         "type": "official",
-        "text": "Re:Monster 2"
-      },
-      {
-        "lang": "en",
-        "type": "syn",
         "text": "Re:Monster 2"
       },
       {
@@ -577623,13 +577703,13 @@
         "text": "Dr. Stone Season 4 Part 3"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Dr. Stone: Science Future (2026)"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Dr. Stone: Science Future (2026)"
       },
       {
@@ -577748,13 +577828,13 @@
     "aid": "19620",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Blue Lock: Neo Egoist League"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Blue Lock: Neo Egoist League"
       },
       {
@@ -577768,13 +577848,13 @@
     "aid": "19621",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Hotel Inhumans (2026)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Hotel Inhumans (2026)"
       },
       {
@@ -577873,13 +577953,13 @@
     "aid": "19625",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Marriage Toxin"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Marriage Toxin"
       },
       {
@@ -578746,6 +578826,11 @@
         "lang": "ja",
         "type": "official",
         "text": "君のことが大大大大大好きな100人の彼女 (2026)"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "超超超超超喜歡你的100個女朋友 第三季"
       }
     ]
   },
@@ -579513,12 +579598,12 @@
         "text": "Kozmička princeza Kaguya!"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "La princesa Kaguya del cosmos"
       },
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "La princesa Kaguya del cosmos"
       },
@@ -581091,6 +581176,11 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "令和妖神斑小姐"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "令和妖神斑小姐"
       }
     ]
   },
@@ -581405,17 +581495,17 @@
       {
         "lang": "en",
         "type": "official",
-        "text": "Gachiakuta 2"
+        "text": "Gachiakuta (2027)"
       },
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Gachiakuta 2"
+        "text": "Gachiakuta (2027)"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "ガチアクタ 2"
+        "text": "ガチアクタ (2027)"
       }
     ]
   },
@@ -582833,6 +582923,11 @@
         "text": "The World Is Dancing"
       },
       {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "THE WORLD IS DANCING 世界在起舞"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "World Is Dancing"
@@ -583038,13 +583133,13 @@
         "text": "Dragon Ball Super - Beerus"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "de",
+        "type": "official",
         "text": "Dragon Ball Super: Beerus"
       },
       {
-        "lang": "de",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Dragon Ball Super: Beerus"
       },
       {
@@ -583388,12 +583483,12 @@
     "aid": "19873",
     "titles": [
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Chainsmoker Cat"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Chainsmoker Cat"
       },
@@ -584026,6 +584121,11 @@
         "lang": "ja",
         "type": "official",
         "text": "落第賢者の学院無双 ~二度目の転生, Sランクチート魔術師冒険録~"
+      },
+      {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "落第賢者的學院無雙～第二次轉生的 S 級開外掛魔術師冒險錄～"
       }
     ]
   },
@@ -593273,6 +593373,11 @@
         "text": "The Shy Snow Woman and the Cursed Ring"
       },
       {
+        "lang": "ko",
+        "type": "syn",
+        "text": "낯가림 심한 미망인 설녀와 저주의 반지"
+      },
+      {
         "lang": "zh-Hant",
         "type": "syn",
         "text": "不擅交際的未亡人雪女與詛咒戒指"
@@ -598026,6 +598131,26 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "灵笼: 落子无悔"
+      }
+    ]
+  },
+  {
+    "aid": "20596",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Sekigan, Sekiwan, Sekkyaku no Majutsushi"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The One-Eyed, One-Armed, One-Legged Sorcerer"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "隻眼・隻腕・隻脚の魔術師"
       }
     ]
   }
