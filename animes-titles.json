@@ -597033,6 +597033,11 @@
         "text": "Secret Jouju: Byeorui Yeosin"
       },
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Secret Jouju: Guardians of Star"
+      },
+      {
         "lang": "ko",
         "type": "official",
         "text": "시크릿 쥬쥬 별의 여신"
@@ -598151,6 +598156,26 @@
         "lang": "ja",
         "type": "official",
         "text": "隻眼・隻腕・隻脚の魔術師"
+      }
+    ]
+  },
+  {
+    "aid": "20597",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Beyraiderz Shogun"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "BeyWarriors: BeyRaiderz"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ベイウォーリアーズ ベイレイダーズ"
       }
     ]
   }
