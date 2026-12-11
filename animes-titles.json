@@ -366913,12 +366913,12 @@
         "text": "maidragon"
       },
       {
-        "lang": "en",
+        "lang": "fr",
         "type": "official",
         "text": "Miss Kobayashi`s Dragon Maid"
       },
       {
-        "lang": "fr",
+        "lang": "en",
         "type": "official",
         "text": "Miss Kobayashi`s Dragon Maid"
       },
@@ -366992,6 +366992,11 @@
   {
     "aid": "12093",
     "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "I Want to Deliver Your Voice"
+      },
       {
         "lang": "x-jat",
         "type": "main",
@@ -367513,13 +367518,13 @@
         "text": "saikikusuo"
       },
       {
-        "lang": "pl",
-        "type": "syn",
+        "lang": "en",
+        "type": "official",
         "text": "The Disastrous Life of Saiki K."
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "pl",
+        "type": "syn",
         "text": "The Disastrous Life of Saiki K."
       },
       {
@@ -367833,12 +367838,12 @@
         "text": "Strike the Blood II"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Strike the Blood II"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Strike the Blood II"
       },
@@ -367958,13 +367963,13 @@
     "aid": "12127",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Master of Torque Season 3"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "Master of Torque Season 3"
       },
       {
@@ -368243,17 +368248,17 @@
         "text": "violet"
       },
       {
+        "lang": "es",
+        "type": "official",
+        "text": "Violet Evergarden"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Violet Evergarden"
       },
       {
         "lang": "es-419",
-        "type": "official",
-        "text": "Violet Evergarden"
-      },
-      {
-        "lang": "es",
         "type": "official",
         "text": "Violet Evergarden"
       },
@@ -368703,13 +368708,13 @@
     "aid": "12158",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Mahou Shoujo? Naria Girls"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Mahou Shoujo? Naria Girls"
       },
       {
@@ -368768,13 +368773,13 @@
     "aid": "12192",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Gakuen Handsome"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Gakuen Handsome"
       },
       {
@@ -368903,14 +368908,14 @@
     "aid": "12197",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Super Lovers 2"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "SUPER LOVERS 2"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Super Lovers 2"
       },
       {
         "lang": "en",
@@ -368953,13 +368958,13 @@
     "aid": "12199",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Heybot!"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Heybot!"
       },
       {
@@ -369048,13 +369053,13 @@
         "text": "終末的伊澤塔"
       },
       {
-        "lang": "zh-Hans",
-        "type": "official",
+        "lang": "x-unk",
+        "type": "syn",
         "text": "终末的伊泽塔"
       },
       {
-        "lang": "x-unk",
-        "type": "syn",
+        "lang": "zh-Hans",
+        "type": "official",
         "text": "终末的伊泽塔"
       }
     ]
@@ -369078,14 +369083,14 @@
     "aid": "12203",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Usalullaby"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "USALULLABY"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Usalullaby"
       }
     ]
   },
@@ -369168,14 +369173,14 @@
     "aid": "12209",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Devour Dinner"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "DEVOUR DINNER"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Devour Dinner"
       }
     ]
   },
@@ -369183,14 +369188,14 @@
     "aid": "12210",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Jam"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "JAM"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Jam"
       }
     ]
   },
@@ -369613,14 +369618,14 @@
     "aid": "12232",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "The Curious Kitty & Friends"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "THE CURIOUS KITTY & FRIENDS"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "The Curious Kitty & Friends"
       },
       {
         "lang": "x-jat",
@@ -369848,6 +369853,11 @@
         "text": "L`école des petites sorcières"
       },
       {
+        "lang": "pl",
+        "type": "official",
+        "text": "Little Witch Academia (2017)"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Little Witch Academia (2017)"
@@ -369855,11 +369865,6 @@
       {
         "lang": "en",
         "type": "syn",
-        "text": "Little Witch Academia (2017)"
-      },
-      {
-        "lang": "pl",
-        "type": "official",
         "text": "Little Witch Academia (2017)"
       },
       {
@@ -370528,12 +370533,12 @@
         "text": "Tales of Zestiria the Cross (2017)"
       },
       {
-        "lang": "en",
+        "lang": "ja",
         "type": "official",
         "text": "Tales of Zestiria the X (2017)"
       },
       {
-        "lang": "ja",
+        "lang": "en",
         "type": "official",
         "text": "Tales of Zestiria the X (2017)"
       },
@@ -371033,13 +371038,13 @@
         "text": "No Game No Life 0"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "No Game No Life Zero"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "No Game No Life Zero"
       },
       {
@@ -371098,13 +371103,13 @@
         "text": "Cyborg 009 : Appel de la justice"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "fr",
+        "type": "official",
         "text": "Cyborg 009: Call of Justice"
       },
       {
-        "lang": "fr",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Cyborg 009: Call of Justice"
       },
       {
@@ -371373,13 +371378,13 @@
         "text": "Gabriel Dropout"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Gabriel Dropout"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Gabriel Dropout"
       },
       {
@@ -371788,14 +371793,14 @@
     "aid": "12309",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "FASTENING DAYS 2"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Fastening Days 2"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "FASTENING DAYS 2"
       },
       {
         "lang": "ar",
@@ -371863,18 +371868,8 @@
     "aid": "12315",
     "titles": [
       {
-        "lang": "pl",
+        "lang": "it",
         "type": "official",
-        "text": "Godzilla"
-      },
-      {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Godzilla"
-      },
-      {
-        "lang": "en",
-        "type": "syn",
         "text": "Godzilla"
       },
       {
@@ -371883,19 +371878,29 @@
         "text": "Godzilla"
       },
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "GODZILLA"
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Godzilla"
       },
       {
-        "lang": "it",
+        "lang": "pl",
         "type": "official",
+        "text": "Godzilla"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
         "text": "Godzilla"
       },
       {
         "lang": "fr",
         "type": "official",
         "text": "Godzilla"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "GODZILLA"
       },
       {
         "lang": "it",
@@ -371998,7 +372003,7 @@
     "aid": "12318",
     "titles": [
       {
-        "lang": "ko",
+        "lang": "de",
         "type": "official",
         "text": "ID-0"
       },
@@ -372008,12 +372013,12 @@
         "text": "ID-0"
       },
       {
-        "lang": "ja",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "ID-0"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "ko",
         "type": "official",
         "text": "ID-0"
       },
@@ -372023,7 +372028,7 @@
         "text": "ID-0"
       },
       {
-        "lang": "de",
+        "lang": "ja",
         "type": "official",
         "text": "ID-0"
       },
@@ -372173,13 +372178,13 @@
     "aid": "12324",
     "titles": [
       {
-        "lang": "de",
-        "type": "syn",
+        "lang": "en",
+        "type": "official",
         "text": "Seven Mortal Sins"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "de",
+        "type": "syn",
         "text": "Seven Mortal Sins"
       },
       {
@@ -372258,12 +372263,12 @@
         "text": "Seiren"
       },
       {
-        "lang": "ko",
+        "lang": "x-kot",
         "type": "official",
         "text": "세이렌"
       },
       {
-        "lang": "x-kot",
+        "lang": "ko",
         "type": "official",
         "text": "세이렌"
       },
@@ -372338,13 +372343,13 @@
     "aid": "12330",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Alice in Deadly School"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Alice in Deadly School"
       },
       {
@@ -372368,13 +372373,13 @@
         "text": "Soul Worker: Your Destiny Awaits"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "Soulworker: Your Destiny Awaits"
       },
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Soulworker: Your Destiny Awaits"
       },
       {
@@ -372488,14 +372493,14 @@
     "aid": "12336",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "MEKAKUCITY RELOAD"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Mekakucity Reload"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "MEKAKUCITY RELOAD"
       }
     ]
   },
@@ -372588,13 +372593,13 @@
         "text": "Idolish Seven"
       },
       {
-        "lang": "ja",
-        "type": "syn",
+        "lang": "zh-Hans",
+        "type": "official",
         "text": "IDOLiSH7"
       },
       {
-        "lang": "zh-Hans",
-        "type": "official",
+        "lang": "ja",
+        "type": "syn",
         "text": "IDOLiSH7"
       },
       {
@@ -372833,14 +372838,14 @@
     "aid": "12352",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Robber`s Company"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "ROBBER`S COMPANY"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Robber`s Company"
       }
     ]
   },
@@ -373073,12 +373078,12 @@
     "aid": "12361",
     "titles": [
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Girls und Panzer das Finale"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Girls und Panzer das Finale"
       },
@@ -373348,12 +373353,12 @@
         "text": "Онихэй"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "ja",
         "type": "official",
         "text": "鬼平"
       },
       {
-        "lang": "ja",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "鬼平"
       }
@@ -373378,17 +373383,17 @@
     "aid": "12372",
     "titles": [
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Bloodivores"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Bloodivores"
       },
       {
         "lang": "ja",
-        "type": "official",
-        "text": "Bloodivores"
-      },
-      {
-        "lang": "en",
         "type": "official",
         "text": "Bloodivores"
       },
@@ -373443,12 +373448,12 @@
         "text": "demichan"
       },
       {
-        "lang": "pt",
+        "lang": "pt-BR",
         "type": "official",
         "text": "Entrevistas com Garotas Monstro"
       },
       {
-        "lang": "pt-BR",
+        "lang": "pt",
         "type": "official",
         "text": "Entrevistas com Garotas Monstro"
       },
@@ -373538,14 +373543,14 @@
     "aid": "12381",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "DAYS (2017)"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Days (2017)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "DAYS (2017)"
       },
       {
         "lang": "zh-Hans",
@@ -373593,13 +373598,13 @@
         "text": "TO BE HERO"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "To Be Hero"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "To Be Hero"
       },
       {
@@ -373713,13 +373718,13 @@
     "aid": "12387",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Hagane Orchestra"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Hagane Orchestra"
       },
       {
@@ -373843,13 +373848,13 @@
     "aid": "12395",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Tsugumomo"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Tsugumomo"
       },
       {
@@ -374223,14 +374228,14 @@
         "text": "Akiba`s Trip the Animation"
       },
       {
-        "lang": "en",
-        "type": "official",
-        "text": "Akiba`s Trip the Animation"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "AKIBA`S TRIP THE ANIMATION"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Akiba`s Trip the Animation"
       },
       {
         "lang": "x-jat",
@@ -374638,13 +374643,13 @@
         "text": "km"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Knight`s & Magic"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Knight`s & Magic"
       },
       {
@@ -374868,13 +374873,13 @@
     "aid": "12430",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "One Punch Man (2019)"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "One Punch Man (2019)"
       },
       {
@@ -374953,12 +374958,12 @@
         "text": "ワンパンマン 2"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "一拳超人 第二季"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "一拳超人 第二季"
       }
@@ -375013,7 +375018,7 @@
         "text": "Kedi Çocuk Günleri"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Nyanko Days"
       },
@@ -375023,7 +375028,7 @@
         "text": "Nyanko Days"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Nyanko Days"
       },
@@ -598136,6 +598141,11 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "灵笼: 落子无悔"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "灵笼:落子无悔"
       }
     ]
   },
@@ -598176,6 +598186,66 @@
         "lang": "ja",
         "type": "official",
         "text": "ベイウォーリアーズ ベイレイダーズ"
+      }
+    ]
+  },
+  {
+    "aid": "20598",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Ogami Tsumiki to Ki Nichijou."
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Tsumiki Ogami`s Not-So-Ordinary Life"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "尾守つみきと奇日常."
+      }
+    ]
+  },
+  {
+    "aid": "20599",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Anjo the Mischievous Gal"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Yancha Gal no Anjou-san"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "やんちゃギャルの安城さん"
+      }
+    ]
+  },
+  {
+    "aid": "20600",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Maydare Tensei Monogatari"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Tales of Reincarnation in Maydare"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "メイデーア転生物語"
       }
     ]
   }
