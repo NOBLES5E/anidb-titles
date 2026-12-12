@@ -428304,13 +428304,8 @@
     "titles": [
       {
         "lang": "en",
-        "type": "short",
-        "text": "Beryl and Sapphire"
-      },
-      {
-        "lang": "x-unk",
         "type": "syn",
-        "text": "https://www.imdb.com/title/tt35634364/?ref_=fn_t_1"
+        "text": "Beryl and Sapphire"
       },
       {
         "lang": "x-zht",
@@ -493463,6 +493458,11 @@
         "text": "An Ling Yu Shi Di Qi"
       },
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Stitch & Ai"
+      },
+      {
         "lang": "zh-Hans",
         "type": "official",
         "text": "安玲与史迪奇"
@@ -555135,21 +555135,6 @@
     ]
   },
   {
-    "aid": "18762",
-    "titles": [
-      {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Kengan Ashura (2024)"
-      },
-      {
-        "lang": "ja",
-        "type": "official",
-        "text": "ケンガンアシュラ (20243)"
-      }
-    ]
-  },
-  {
     "aid": "18763",
     "titles": [
       {
@@ -562569,7 +562554,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Rakshasa Street 4"
       },
       {
@@ -562993,13 +562978,13 @@
     "aid": "19022",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Gnosia"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Gnosia"
       },
       {
@@ -563011,16 +562996,6 @@
         "lang": "ja",
         "type": "syn",
         "text": "グノーシア"
-      }
-    ]
-  },
-  {
-    "aid": "19023",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Himouto! Umaru-chanS"
       }
     ]
   },
@@ -574850,16 +574825,6 @@
     ]
   },
   {
-    "aid": "19495",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Legends of the Three Realms"
-      }
-    ]
-  },
-  {
     "aid": "19496",
     "titles": [
       {
@@ -575323,6 +575288,11 @@
         "text": "Akane-banashi"
       },
       {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Akane-banashi"
+      },
+      {
         "lang": "es-419",
         "type": "official",
         "text": "Akane-banashi"
@@ -575330,11 +575300,6 @@
       {
         "lang": "pt-BR",
         "type": "official",
-        "text": "Akane-banashi"
-      },
-      {
-        "lang": "x-jat",
-        "type": "main",
         "text": "Akane-banashi"
       },
       {
@@ -575798,14 +575763,14 @@
     "aid": "19532",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "SEKIRO: NO DEFEAT"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Sekiro: No Defeat"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "SEKIRO: NO DEFEAT"
       },
       {
         "lang": "en",
@@ -575948,13 +575913,13 @@
     "aid": "19538",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Liar Game"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Liar Game"
       },
       {
@@ -576988,12 +576953,12 @@
         "text": "Mofa Gongzhu De Xiao Fannao"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "The Fated Magical Princess: Who Made Me a Princess"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "The Fated Magical Princess: Who Made Me a Princess"
       },
@@ -577523,14 +577488,14 @@
     "aid": "19604",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Death Stranding Mosquito"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "DEATH STRANDING MOSQUITO"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Death Stranding Mosquito"
       }
     ]
   },
@@ -577708,13 +577673,13 @@
         "text": "Dr. Stone Season 4 Part 3"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Dr. Stone: Science Future (2026)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Dr. Stone: Science Future (2026)"
       },
       {
@@ -577853,13 +577818,13 @@
     "aid": "19621",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Hotel Inhumans (2026)"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Hotel Inhumans (2026)"
       },
       {
@@ -577958,24 +577923,24 @@
     "aid": "19625",
     "titles": [
       {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Marriage Toxin"
+      },
+      {
         "lang": "en",
         "type": "official",
         "text": "Marriage Toxin"
       },
       {
         "lang": "x-jat",
-        "type": "main",
-        "text": "Marriage Toxin"
+        "type": "syn",
+        "text": "Marriagetoxin"
       },
       {
         "lang": "de",
         "type": "official",
         "text": "MARRIAGETOXIN"
-      },
-      {
-        "lang": "x-jat",
-        "type": "syn",
-        "text": "Marriagetoxin"
       },
       {
         "lang": "ja",
@@ -579603,12 +579568,12 @@
         "text": "Kozmička princeza Kaguya!"
       },
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "La princesa Kaguya del cosmos"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "La princesa Kaguya del cosmos"
       },
@@ -588360,7 +588325,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Nageki no aisukyandii"
+        "text": "Nageki no Ice Candy"
       },
       {
         "lang": "ja",
@@ -595173,6 +595138,11 @@
     "aid": "20442",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Backstage at Oushun Academy"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Oushun Jogakuin no Danyuu"
@@ -595256,21 +595226,6 @@
         "lang": "ja",
         "type": "official",
         "text": "奴隷からの期待と評価のせいで搾取できないのだが"
-      }
-    ]
-  },
-  {
-    "aid": "20446",
-    "titles": [
-      {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Backstage at Oushun Academy"
-      },
-      {
-        "lang": "ja",
-        "type": "official",
-        "text": "Oushun Jogakuin no Danyuu"
       }
     ]
   },
@@ -595578,13 +595533,13 @@
     "aid": "20460",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "The Boxer"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "The Boxer"
       },
       {
@@ -596938,14 +596893,14 @@
     "aid": "20534",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "Paradox Live THE MOVIE"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Paradox Live the Movie"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "Paradox Live THE MOVIE"
       }
     ]
   },
@@ -596953,13 +596908,13 @@
     "aid": "20535",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Spy x Family (2027)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Spy x Family (2027)"
       },
       {
@@ -598246,6 +598201,136 @@
         "lang": "ja",
         "type": "official",
         "text": "メイデーア転生物語"
+      }
+    ]
+  },
+  {
+    "aid": "20601",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Suieibu Kanojo ha Kashidashicyuu."
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "水泳部カノジョは貸出中。"
+      }
+    ]
+  },
+  {
+    "aid": "20602",
+    "titles": [
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "BIOHAZARD fragments"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Biohazard: Fragments"
+      }
+    ]
+  },
+  {
+    "aid": "20603",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "He Does a Body Good"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Karada ni Ii Otoko"
+      }
+    ]
+  },
+  {
+    "aid": "20604",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Rakshasa Street 5"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Rakshasa Street 5th Season"
+      },
+      {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Zhen Hun Jie 5"
+      },
+      {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Zhen Hun Jie 5th Season"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Zhen Hun Jie Di Wu Ji"
+      },
+      {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Zhen Hun Jie: Wangguo Fenzheng Pian"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "镇魂街 王国纷争篇"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "镇魂街 第五季"
+      }
+    ]
+  },
+  {
+    "aid": "20605",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Black Night Parade"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Black Night Parade"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ブラックナイトパレード"
+      }
+    ]
+  },
+  {
+    "aid": "20606",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "A Reincarnated Witch Spells Doom"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Tensei Majo wa Horobi o Tsugeru"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "転生魔女は滅びを告げる"
       }
     ]
   }
