@@ -489005,36 +489005,6 @@
     ]
   },
   {
-    "aid": "16464",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Glass"
-      },
-      {
-        "lang": "ja",
-        "type": "official",
-        "text": "Glass"
-      }
-    ]
-  },
-  {
-    "aid": "16465",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "New Glass"
-      },
-      {
-        "lang": "ja",
-        "type": "official",
-        "text": "New Glass"
-      }
-    ]
-  },
-  {
     "aid": "16466",
     "titles": [
       {
@@ -490078,13 +490048,13 @@
     "aid": "16519",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Blue Lock"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Blue Lock"
       },
       {
@@ -490228,13 +490198,13 @@
     "aid": "16527",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Love All Play"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Love All Play"
       },
       {
@@ -491728,13 +491698,13 @@
     "aid": "16588",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Under Ninja"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Under Ninja"
       },
       {
@@ -491748,12 +491718,12 @@
         "text": "アンダーニンジャ"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "地下忍者"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "地下忍者"
       }
@@ -492303,12 +492273,12 @@
         "text": "Kijin Gentou Shou"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Sword of the Demon Hunter"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Sword of the Demon Hunter"
       },
@@ -492333,12 +492303,12 @@
         "text": "鬼人幻灯抄￴"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "ja",
         "type": "official",
         "text": "鬼人幻燈抄"
       },
       {
-        "lang": "ja",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "鬼人幻燈抄"
       }
@@ -492903,12 +492873,12 @@
         "text": "Great Journey of Teenagers 2nd Season"
       },
       {
-        "lang": "x-zht",
+        "lang": "x-unk",
         "type": "syn",
         "text": "Shao Nian Ge Xing 2nd Season Part 1"
       },
       {
-        "lang": "x-unk",
+        "lang": "x-zht",
         "type": "syn",
         "text": "Shao Nian Ge Xing 2nd Season Part 1"
       },
@@ -494213,12 +494183,12 @@
         "text": "Kidou Senshi Gundam: Suisei no Majo"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Mobile Suit Gundam: The Witch from Mercury"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Mobile Suit Gundam: The Witch from Mercury"
       },
@@ -494283,12 +494253,12 @@
         "text": "Kidou Senshi Gundam: Cucuruz Doan no Shima"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Mobile Suit Gundam: Cucuruz Doan`s Island"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Mobile Suit Gundam: Cucuruz Doan`s Island"
       },
@@ -494750,7 +494720,7 @@
       {
         "lang": "x-zht",
         "type": "main",
-        "text": "Hei Mao Jing Zhan Zhi Fei Cui Zhi Xing"
+        "text": "Hei Mao Jing Zhang: Zhi Fei Cui Zhi Xing"
       },
       {
         "lang": "zh-Hans",
@@ -496383,13 +496353,13 @@
     "aid": "16794",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Estab Life: Great Escape"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Estab Life: Great Escape"
       },
       {
@@ -496528,11 +496498,6 @@
     "aid": "16796",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
-        "text": "Tales of Luminaria the Fateful Crossroad"
-      },
-      {
         "lang": "de",
         "type": "official",
         "text": "Tales of Luminaria the Fateful Crossroad"
@@ -496541,6 +496506,11 @@
         "lang": "ja",
         "type": "official",
         "text": "TALES OF LUMINARIA The Fateful Crossroad"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Tales of Luminaria the Fateful Crossroad"
       },
       {
         "lang": "x-jat",
@@ -496648,12 +496618,12 @@
         "text": "Dům na vlnách"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "Hogar a la deriva"
       },
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "Hogar a la deriva"
       },
@@ -497148,14 +497118,14 @@
     "aid": "16823",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Junk Head (2017)"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "JUNK HEAD (2017)"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Junk Head (2017)"
       }
     ]
   },
@@ -497258,13 +497228,13 @@
     "aid": "16827",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Sugar Apple Fairy Tale"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Sugar Apple Fairy Tale"
       },
       {
@@ -497538,12 +497508,12 @@
         "text": "Détective Conan : Apprenti criminel"
       },
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "Detective Conan: Hanzawa el Culpable"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "Detective Conan: Hanzawa el Culpable"
       },
@@ -507615,66 +507585,6 @@
     ]
   },
   {
-    "aid": "17215",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Battlefield of the Crazy Empresses (2020)"
-      },
-      {
-        "lang": "zh",
-        "type": "official",
-        "text": "战神狂妃：凤倾天下"
-      }
-    ]
-  },
-  {
-    "aid": "17216",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Conspiracy of Love (2019)"
-      },
-      {
-        "lang": "zh",
-        "type": "official",
-        "text": "谋爱上瘾"
-      }
-    ]
-  },
-  {
-    "aid": "17217",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Favour (2020)"
-      },
-      {
-        "lang": "zh",
-        "type": "official",
-        "text": "宠宠欲动 第1季"
-      }
-    ]
-  },
-  {
-    "aid": "17218",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Feel the Fairies (2020)"
-      },
-      {
-        "lang": "zh",
-        "type": "official",
-        "text": "朝堂有妖气"
-      }
-    ]
-  },
-  {
     "aid": "17219",
     "titles": [
       {
@@ -509020,7 +508930,7 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Mahou Sensei Negima!: Introduction Film"
+        "text": "Mahou Sensei Negima! Introduction Film"
       },
       {
         "lang": "ja",
@@ -563785,17 +563695,17 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Nozomanu Fushi no Boukensha 2"
+        "text": "Nozomanu Fushi no Boukensha II"
       },
       {
         "lang": "en",
         "type": "syn",
-        "text": "The Unwanted Undead Adventurer 2"
+        "text": "The Unwanted Undead Adventurer II"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "望まぬ不死の冒険者 2"
+        "text": "望まぬ不死の冒険者II"
       }
     ]
   },
@@ -594283,9 +594193,19 @@
         "text": "Laon-ui Namja"
       },
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Seeing Double"
+      },
+      {
         "lang": "ko",
         "type": "official",
         "text": "라온의 남자"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "罗温的男人"
       }
     ]
   },
@@ -595976,21 +595896,6 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "吴狄的足球"
-      }
-    ]
-  },
-  {
-    "aid": "20482",
-    "titles": [
-      {
-        "lang": "x-zht",
-        "type": "main",
-        "text": "Wo Yeye"
-      },
-      {
-        "lang": "zh-Hans",
-        "type": "official",
-        "text": "我爷爷"
       }
     ]
   },
@@ -598331,6 +598236,26 @@
         "lang": "ja",
         "type": "official",
         "text": "転生魔女は滅びを告げる"
+      }
+    ]
+  },
+  {
+    "aid": "20607",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Futsuu no Keion Bu"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Girl Meets Rock!"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ふつうの軽音部"
       }
     ]
   }
