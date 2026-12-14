@@ -578848,14 +578848,44 @@
         "text": "Diários de uma Apotecária: O Filme - O Tesouro da Imperatriz Falecida"
       },
       {
+        "lang": "de",
+        "type": "official",
+        "text": "Die Tagebücher der Apothekerin: Der Schatz einer verstorbenen Dame"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Gekijouban Kusuriya no Hitorigoto: Bouhi no Hihou"
       },
       {
+        "lang": "it",
+        "type": "official",
+        "text": "Il monologo della Speziale: Il tesoro della dama scomparsa"
+      },
+      {
+        "lang": "fr",
+        "type": "official",
+        "text": "Les Carnets de l`apothicaire : Le Trésor de la dame disparue"
+      },
+      {
+        "lang": "es-419",
+        "type": "official",
+        "text": "Los diarios de la boticaria: El tesoro de la dama fallecida"
+      },
+      {
+        "lang": "es",
+        "type": "official",
+        "text": "Los diarios de la boticaria: El tesoro de la difunta dama"
+      },
+      {
         "lang": "en",
         "type": "syn",
         "text": "The Apothecary Diaries the Movie: The Deceased Empress` Treasure"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "The Apothecary Diaries: The Late Lady`s Treasure"
       },
       {
         "lang": "ja",
@@ -579478,12 +579508,12 @@
         "text": "Kozmička princeza Kaguya!"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "La princesa Kaguya del cosmos"
       },
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "La princesa Kaguya del cosmos"
       },
@@ -591759,6 +591789,11 @@
     "titles": [
       {
         "lang": "x-zht",
+        "type": "syn",
+        "text": "Di Ling Ai 2nd Season"
+      },
+      {
+        "lang": "x-zht",
         "type": "main",
         "text": "Di Ling Ai: Shui Xin Chan"
       },
@@ -591766,6 +591801,11 @@
         "lang": "en",
         "type": "syn",
         "text": "Divine Love 2"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Divine Love 2nd Season"
       },
       {
         "lang": "en",
@@ -594448,13 +594488,13 @@
     "aid": "20413",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Phantom Busters"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Phantom Busters"
       },
       {
@@ -594713,13 +594753,13 @@
     "aid": "20426",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Liar Game 2"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Liar Game 2"
       },
       {
@@ -595453,13 +595493,13 @@
     "aid": "20460",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "The Boxer"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "The Boxer"
       },
       {
@@ -596568,13 +596608,13 @@
     "aid": "20521",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Spirit Circle"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Spirit Circle"
       },
       {
@@ -598256,6 +598296,41 @@
         "lang": "ja",
         "type": "official",
         "text": "ふつうの軽音部"
+      }
+    ]
+  },
+  {
+    "aid": "20608",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Zeikin de Katta Hon"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "税金で買った本"
+      }
+    ]
+  },
+  {
+    "aid": "20609",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Exorcist no Kiyoshi-kun"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Ultimate Exorcist Kiyoshi"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "悪祓士のキヨシくん"
       }
     ]
   }
