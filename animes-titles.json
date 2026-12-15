@@ -257363,12 +257363,12 @@
         "text": "Electromagnetic Wave Woman and Adolescent Man"
       },
       {
-        "lang": "en",
+        "lang": "es-419",
         "type": "official",
         "text": "Ground Control to Psychoelectric Girl"
       },
       {
-        "lang": "es-419",
+        "lang": "en",
         "type": "official",
         "text": "Ground Control to Psychoelectric Girl"
       },
@@ -257427,6 +257427,11 @@
   {
     "aid": "7904",
     "titles": [
+      {
+        "lang": "x-jat",
+        "type": "syn",
+        "text": "T.P. Sakura - Time Paladin Sakura - Jikū Bōeisen"
+      },
       {
         "lang": "x-jat",
         "type": "main",
@@ -550468,6 +550473,11 @@
         "text": "Seiyoku Tsuyotsuyo The Animation"
       },
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Super Strong Sex Drive The Animation"
+      },
+      {
         "lang": "ko",
         "type": "syn",
         "text": "성욕 불끈불끈"
@@ -567191,6 +567201,11 @@
         "lang": "x-jat",
         "type": "main",
         "text": "Kairyuu to Yuubin`ya-san"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Pokémon: Dragonite and the Special Delivery"
       },
       {
         "lang": "ja",
@@ -596953,6 +596968,11 @@
     "aid": "20540",
     "titles": [
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Secret Jouju: Bijou of Star"
+      },
+      {
         "lang": "x-kot",
         "type": "main",
         "text": "Secret Jouju: Byeol-ui Boseog"
@@ -598329,8 +598349,33 @@
       },
       {
         "lang": "ja",
+        "type": "kana",
+        "text": "エクソシストのキヨシくん"
+      },
+      {
+        "lang": "ja",
         "type": "official",
         "text": "悪祓士のキヨシくん"
+      }
+    ]
+  },
+  {
+    "aid": "20610",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Haru no Arashi to Monster"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Spring Storm and Monster"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "春の嵐とモンスター"
       }
     ]
   }
