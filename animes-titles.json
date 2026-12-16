@@ -526568,11 +526568,6 @@
         "text": "Made in Abyss (2026)"
       },
       {
-        "lang": "en",
-        "type": "syn",
-        "text": "Made in Abyss: Awakening Mystery"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "メイドインアビス (2026)"
@@ -537979,7 +537974,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The World`s Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2027)"
       },
       {
@@ -559236,6 +559231,11 @@
         "lang": "zh-Hant",
         "type": "official",
         "text": "劇場版 我內心的糟糕念頭"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "我心里危险的东西 剧场版"
       }
     ]
   },
@@ -564038,6 +564038,11 @@
         "text": "Arcanadea"
       },
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Arcanadea"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "アルカナディア"
@@ -564293,12 +564298,12 @@
         "text": "Hateshinaki Scarlet"
       },
       {
-        "lang": "pl",
+        "lang": "en",
         "type": "official",
         "text": "Scarlet"
       },
       {
-        "lang": "en",
+        "lang": "pl",
         "type": "official",
         "text": "Scarlet"
       },
@@ -564878,13 +564883,13 @@
     "aid": "19095",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "My Melody & Kuromi"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "My Melody & Kuromi"
       },
       {
@@ -566679,7 +566684,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The Kept Man of the Princess Knight"
       },
       {
@@ -568514,7 +568519,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Medaka Kuroiwa Is Impervious to My Charms Season 2"
       },
       {
@@ -575424,7 +575429,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat"
       },
       {
@@ -576659,7 +576664,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Inherit the Winds"
       },
       {
@@ -577924,8 +577929,8 @@
       },
       {
         "lang": "en",
-        "type": "syn",
-        "text": "The Tale of the Scholar-Official Matsurika"
+        "type": "official",
+        "text": "Tales of Matsurika: The Girl Who Never Forgets"
       },
       {
         "lang": "ja",
@@ -578674,8 +578679,8 @@
       },
       {
         "lang": "en",
-        "type": "syn",
-        "text": "Isshiki-san Wants to Know About Love"
+        "type": "official",
+        "text": "Isshiki-san Wants to Know Love"
       },
       {
         "lang": "ja",
@@ -580174,7 +580179,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend"
       },
       {
@@ -580369,7 +580374,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Now That We Draw"
       },
       {
@@ -581694,7 +581699,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Are You a Jirai Girl, Chihara-san?"
       },
       {
@@ -581913,9 +581918,9 @@
     "aid": "19799",
     "titles": [
       {
-        "lang": "ja",
+        "lang": "en",
         "type": "official",
-        "text": "ONE PUNCH MAN (2027)"
+        "text": "One Punch Man (2027)"
       },
       {
         "lang": "x-jat",
@@ -581923,9 +581928,9 @@
         "text": "One Punch Man (2027)"
       },
       {
-        "lang": "en",
-        "type": "syn",
-        "text": "One Punch Man (2027)"
+        "lang": "ja",
+        "type": "official",
+        "text": "ONE PUNCH MAN (2027)"
       },
       {
         "lang": "x-jat",
@@ -582119,7 +582124,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "I Lost My Adventurer`s License, but It`s Fine Because I Have an Adorable Daughter Now"
       },
       {
@@ -582679,7 +582684,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "My Sword Saint Master Is Too Cute to Live With!"
       },
       {
@@ -583554,7 +583559,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Welcome to Demon School! Iruma-kun: IruMafia Edition"
       },
       {
@@ -583609,8 +583614,8 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
-        "text": "The Eternal Fool`s Words of Wisdom"
+        "type": "official",
+        "text": "The Eternal Fool`s Words of Wisdom: A Pawsitively Fantastic Adventure"
       },
       {
         "lang": "x-jat",
@@ -583638,12 +583643,12 @@
         "text": "The Exiled Cheating Magician Enjoys an Unrestrained Second Life. I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
       },
@@ -584768,6 +584773,11 @@
         "text": "Bless"
       },
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Bless"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "ブレス"
@@ -585014,8 +585024,8 @@
       },
       {
         "lang": "en",
-        "type": "syn",
-        "text": "Reincarnation in the Game World Dan-Katsu: Game Addict Plays \"Encouragement for Job Hunting in Dungeons\" From a \"New Game\""
+        "type": "official",
+        "text": "Reincarnated in a World of Roleplaying Game Dan-Katsu: A Gamer Starts a New Game of \"Advices to Progress Through the Dungeons\""
       },
       {
         "lang": "ja",
@@ -585144,7 +585154,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Multi-mind Mayhem"
       },
       {
@@ -585919,7 +585929,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me"
       },
       {
@@ -586699,7 +586709,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The Diary of a Middle-Aged Sage`s Carefree Life in Another World"
       },
       {
@@ -589024,7 +589034,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The Fledgling Demon Lord`s Starter Shop"
       },
       {
@@ -589543,13 +589553,13 @@
     "aid": "20150",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Marriage Toxin (2027)"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Marriage Toxin (2027)"
       },
       {
@@ -589571,6 +589581,11 @@
         "lang": "en",
         "type": "official",
         "text": "Crowned in a Hundred Days"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "俺が100日で王になる"
       },
       {
         "lang": "zh-Hans",
@@ -590404,7 +590419,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Wound & Bandage"
       },
       {
@@ -590764,7 +590779,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Because I, the True Saint, was Banished, that Country Is Done For!"
       },
       {
@@ -591380,12 +591395,17 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Digimon (2027)"
+        "text": "Digimon Ao no Akashi"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Digimon Crest Azul"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "デジモン (2027)"
+        "text": "デジモンアオノアカシ"
       }
     ]
   },
@@ -594319,7 +594339,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "The Cat and the Dragon (2027)"
       },
       {
@@ -594335,6 +594355,11 @@
       {
         "lang": "x-jat",
         "type": "main",
+        "text": "Shin Oishinbo"
+      },
+      {
+        "lang": "en",
+        "type": "official",
         "text": "Shin Oishinbo"
       },
       {
@@ -594379,7 +594404,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court (2027)"
       },
       {
@@ -596624,7 +596649,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Spirit Circle"
       },
       {
@@ -597563,6 +597588,11 @@
     "aid": "20569",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Above the Dome"
+      },
+      {
         "lang": "x-zht",
         "type": "main",
         "text": "Qiongding Zhi Shang"
@@ -597571,12 +597601,22 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "穹顶之上"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "穹顶之上 AI漫剧版"
       }
     ]
   },
   {
     "aid": "20570",
     "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Portal of Awakening"
+      },
       {
         "lang": "x-zht",
         "type": "main",
@@ -597586,6 +597626,11 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "天启之门"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "天启之门 AI漫剧版"
       }
     ]
   },
@@ -597595,12 +597640,17 @@
       {
         "lang": "x-zht",
         "type": "main",
-        "text": "Jie Mingdeng"
+        "text": "Jie Ming Deng"
       },
       {
         "lang": "zh-Hans",
         "type": "official",
         "text": "借命灯"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "借命灯 AI漫剧版"
       }
     ]
   },
@@ -597610,12 +597660,17 @@
       {
         "lang": "x-zht",
         "type": "main",
-        "text": "Gui Jia Zhongkui"
+        "text": "Gui Jia Zhong Kui"
       },
       {
         "lang": "zh-Hans",
         "type": "official",
         "text": "鬼甲钟馗"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "鬼甲钟馗 AI漫剧版"
       }
     ]
   },
@@ -598376,6 +598431,51 @@
         "lang": "ja",
         "type": "official",
         "text": "春の嵐とモンスター"
+      }
+    ]
+  },
+  {
+    "aid": "20611",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "main",
+        "text": "Dreamland (2026)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ドリームランド"
+      }
+    ]
+  },
+  {
+    "aid": "20613",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "main",
+        "text": "Hero of Robots"
+      },
+      {
+        "lang": "zh",
+        "type": "official",
+        "text": "機鬥勇者 機甲英雄"
+      }
+    ]
+  },
+  {
+    "aid": "20614",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "main",
+        "text": "Hero of Robots 2nd Season"
+      },
+      {
+        "lang": "zh",
+        "type": "official",
+        "text": "機鬥勇者 機甲英雄 第二季"
       }
     ]
   }
