@@ -55994,6 +55994,11 @@
       },
       {
         "lang": "ja",
+        "type": "syn",
+        "text": "暗黒神伝承 武神 ～十六夜情話～"
+      },
+      {
+        "lang": "ja",
         "type": "official",
         "text": "暗黒神伝承 武神 Takegami"
       }
@@ -298573,12 +298578,17 @@
         "text": "神さまのいない日曜日"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "ja",
+        "type": "short",
+        "text": "神ない"
+      },
+      {
+        "lang": "zh-Hant",
         "type": "official",
         "text": "神不在的星期天"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "神不在的星期天"
       },
@@ -471378,6 +471388,11 @@
     "aid": "15795",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Moon-led Journey Across Another World"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Tsuki ga Michibiku Isekai Douchuu"
@@ -471523,13 +471538,13 @@
     "aid": "15804",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Hetalia: World Stars"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Hetalia: World Stars"
       },
       {
@@ -496133,6 +496148,11 @@
     "aid": "16786",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Moon-led Journey Across Another World Second Act"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Tsuki ga Michibiku Isekai Douchuu Dai Ni Maku"
@@ -496141,6 +496161,11 @@
         "lang": "x-jat",
         "type": "short",
         "text": "tsukimichi 2"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Tsukimichi: Moonlit Fantasy Act Two"
       },
       {
         "lang": "en",
@@ -553573,13 +553598,13 @@
         "text": "Hotel Tasokare"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Tasokare Hotel"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Tasokare Hotel"
       },
       {
@@ -553603,6 +553628,11 @@
     "aid": "18710",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Moon-led Journey Across Another World Third Act"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Tsuki ga Michibiku Isekai Douchuu Dai San Maku"
@@ -553611,6 +553641,11 @@
         "lang": "en",
         "type": "official",
         "text": "Tsukimichi: Moonlit Fantasy Season 3"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Tsukimichi: Moonlit Fantasy Third Act"
       },
       {
         "lang": "ja",
@@ -582853,18 +582888,23 @@
         "text": "The World Is Dancing"
       },
       {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "The World Is Dancing"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "THE WORLD IS DANCING"
+      },
+      {
         "lang": "zh-Hant",
         "type": "official",
         "text": "THE WORLD IS DANCING 世界在起舞"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "World Is Dancing"
-      },
-      {
         "lang": "ja",
-        "type": "official",
+        "type": "syn",
         "text": "ワールド イズ ダンシング"
       }
     ]
@@ -598476,6 +598516,36 @@
         "lang": "zh",
         "type": "official",
         "text": "機鬥勇者 機甲英雄 第二季"
+      }
+    ]
+  },
+  {
+    "aid": "20615",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Qian Ting Zong Dong Yuan: Xun Long"
+      },
+      {
+        "lang": "zh",
+        "type": "official",
+        "text": "潜艇总动员：寻龙"
+      }
+    ]
+  },
+  {
+    "aid": "20616",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha."
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "落ちこぼれ衛士見習いの少年. (実は) 最強最悪の暗殺者."
       }
     ]
   }
