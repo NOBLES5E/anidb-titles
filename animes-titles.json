@@ -455788,6 +455788,11 @@
         "text": "Dajiao Niu Meng Gongchang"
       },
       {
+        "lang": "x-unk",
+        "type": "syn",
+        "text": "https://myanimelist.net/anime/44177/Dajiao_Niu_Meng_Gongchang"
+      },
+      {
         "lang": "zh-Hans",
         "type": "official",
         "text": "大角牛梦工场"
@@ -576200,10 +576205,15 @@
       {
         "lang": "x-kot",
         "type": "main",
-        "text": "Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo (The forgotten Princess just wants Peace)"
+        "text": "Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo"
       },
       {
-        "lang": "ja",
+        "lang": "en",
+        "type": "syn",
+        "text": "The Forgotten Princess Wants to Live Peacefully"
+      },
+      {
+        "lang": "ko",
         "type": "official",
         "text": "잊혀진 황녀는 평화롭게 살고 싶어"
       }
@@ -594488,6 +594498,11 @@
         "text": "OVA お隣の贄"
       },
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Neighborhood Offering"
+      },
+      {
         "lang": "ko",
         "type": "syn",
         "text": "이웃집의 산제물"
@@ -594568,13 +594583,13 @@
     "aid": "20413",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Phantom Busters"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Phantom Busters"
       },
       {
@@ -597629,7 +597644,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Above the Dome"
       },
       {
@@ -598546,6 +598561,71 @@
         "lang": "ja",
         "type": "official",
         "text": "落ちこぼれ衛士見習いの少年. (実は) 最強最悪の暗殺者."
+      }
+    ]
+  },
+  {
+    "aid": "20617",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Mado (2027)"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Window Between Us"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "窓 (2027)"
+      }
+    ]
+  },
+  {
+    "aid": "20618",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Fierce Sabre in the Snow"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Sword Snow Stride"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Warriors Brisk in Snow"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Xue Zhong Han Dao Xing"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "雪中悍刀行"
+      }
+    ]
+  },
+  {
+    "aid": "20619",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Qu Ni de Dao"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "去你的岛"
       }
     ]
   }
