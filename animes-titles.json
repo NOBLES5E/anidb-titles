@@ -167108,6 +167108,11 @@
         "text": "Jaś i Magiczna Fasola"
       },
       {
+        "lang": "pt-BR",
+        "type": "official",
+        "text": "João e o Pé de Feijão"
+      },
+      {
         "lang": "pl",
         "type": "syn",
         "text": "Magiczna Fasola"
@@ -556268,13 +556273,13 @@
         "text": "Aharen-san wa Hakarenai S2"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Aharen-san wa Hakarenai Season 2"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Aharen-san wa Hakarenai Season 2"
       },
       {
@@ -556305,16 +556310,11 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Chiyu Mahou no Machigatta Tsukaikata 2"
+        "text": "Chiyu Mahou no Machigatta Tsukaikata Season 2"
       },
       {
         "lang": "en",
         "type": "official",
-        "text": "The Wrong Way to Use Healing Magic 2"
-      },
-      {
-        "lang": "en",
-        "type": "syn",
         "text": "The Wrong Way to Use Healing Magic Season 2"
       },
       {
@@ -556325,7 +556325,7 @@
       {
         "lang": "ja",
         "type": "official",
-        "text": "治癒魔法の間違った使い方 2"
+        "text": "治癒魔法の間違った使い方 Season2"
       }
     ]
   },
@@ -565738,14 +565738,34 @@
         "text": "Huo Feng Liao Yuan 2nd Season"
       },
       {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Huo Feng Liao Yuan Er"
+      },
+      {
         "lang": "en",
         "type": "official",
         "text": "The Ravages of Time 2"
       },
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Ravages of Time 2nd Season"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Ravages of Time Ⅱ"
+      },
+      {
         "lang": "zh-Hans",
         "type": "official",
         "text": "火凤燎原 第二季"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "火凤燎原 贰"
       }
     ]
   },
@@ -566623,13 +566643,13 @@
     "aid": "19157",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Bocchi the Rock! 2"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Bocchi the Rock! 2"
       },
       {
@@ -567563,12 +567583,12 @@
     "aid": "19200",
     "titles": [
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Onmyo Kaiten Re:Birth Verse"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Onmyo Kaiten Re:Birth Verse"
       },
@@ -567658,9 +567678,9 @@
     "aid": "19203",
     "titles": [
       {
-        "lang": "ja",
+        "lang": "fr",
         "type": "official",
-        "text": "BLACK TORCH"
+        "text": "Black Torch"
       },
       {
         "lang": "x-jat",
@@ -567688,9 +567708,9 @@
         "text": "Black Torch"
       },
       {
-        "lang": "fr",
+        "lang": "ja",
         "type": "official",
-        "text": "Black Torch"
+        "text": "BLACK TORCH"
       },
       {
         "lang": "ja",
@@ -567823,6 +567843,11 @@
     "aid": "19208",
     "titles": [
       {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "All You Need Is Kill"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "All You Need Is Kill"
@@ -567830,11 +567855,6 @@
       {
         "lang": "en",
         "type": "official",
-        "text": "All You Need Is Kill"
-      },
-      {
-        "lang": "x-jat",
-        "type": "main",
         "text": "All You Need Is Kill"
       },
       {
@@ -568343,9 +568363,9 @@
     "aid": "19230",
     "titles": [
       {
-        "lang": "ja",
+        "lang": "en",
         "type": "official",
-        "text": "DIGIMON BEATBREAK"
+        "text": "Digimon Beatbreak"
       },
       {
         "lang": "x-jat",
@@ -568353,9 +568373,9 @@
         "text": "Digimon Beatbreak"
       },
       {
-        "lang": "en",
+        "lang": "ja",
         "type": "official",
-        "text": "Digimon Beatbreak"
+        "text": "DIGIMON BEATBREAK"
       },
       {
         "lang": "x-unk",
@@ -568583,13 +568603,13 @@
     "aid": "19239",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "Future Kid Takara"
       },
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Future Kid Takara"
       }
     ]
@@ -568898,13 +568918,13 @@
     "aid": "19260",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Medalist (2026)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Medalist (2026)"
       },
       {
@@ -569843,13 +569863,13 @@
     "aid": "19300",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Sunny"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "Sunny"
       }
     ]
@@ -569998,12 +570018,12 @@
         "text": "Anche il consiglio studentesco cade in fallo!"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Even the Student Council Has Its Holes"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Even the Student Council Has Its Holes"
       },
@@ -570828,12 +570848,12 @@
         "text": "Lạc trong ánh sao"
       },
       {
-        "lang": "es",
+        "lang": "es-419",
         "type": "official",
         "text": "Lo que le falta a esta estrella"
       },
       {
-        "lang": "es-419",
+        "lang": "es",
         "type": "official",
         "text": "Lo que le falta a esta estrella"
       },
@@ -578278,6 +578298,11 @@
     "aid": "19640",
     "titles": [
       {
+        "lang": "ja",
+        "type": "official",
+        "text": "WITCH WATCH (2027)"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Witch Watch (2027)"
@@ -578286,11 +578311,6 @@
         "lang": "en",
         "type": "syn",
         "text": "Witch Watch (2027)"
-      },
-      {
-        "lang": "ja",
-        "type": "official",
-        "text": "WITCH WATCH (2027)"
       },
       {
         "lang": "ja",
@@ -578336,6 +578356,11 @@
         "lang": "ja",
         "type": "official",
         "text": "おしかけ! 爆乳ギャルハーレム性活"
+      },
+      {
+        "lang": "ja",
+        "type": "syn",
+        "text": "おしかけ！爆乳ギャルハーレム性活"
       }
     ]
   },
@@ -580735,12 +580760,12 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Everyday Host (Zokuhen)"
+        "text": "Everyday Host (2027)"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "えぶりでいホスト (続編)"
+        "text": "えぶりでいホスト (2027)"
       }
     ]
   },
@@ -594519,6 +594544,11 @@
     "titles": [
       {
         "lang": "x-jat",
+        "type": "short",
+        "text": "odeholo"
+      },
+      {
+        "lang": "x-jat",
         "type": "main",
         "text": "Odekake Hololive"
       },
@@ -598626,6 +598656,61 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "去你的岛"
+      }
+    ]
+  },
+  {
+    "aid": "20620",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Hoshitabi Shounen"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Star Tripper"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "星旅少年"
+      }
+    ]
+  },
+  {
+    "aid": "20621",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Tougen Anki: Nikko Kegon Falls Arc (2027)"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Tougen Anki: Nikkou Kegon no Taki Hen (2027)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "桃源暗鬼~日光・華厳の滝編~ (2027)"
+      }
+    ]
+  },
+  {
+    "aid": "20622",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Bottle George"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ボトルジョージ"
       }
     ]
   }
