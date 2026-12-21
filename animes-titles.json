@@ -377918,6 +377918,11 @@
         "text": "My First Girlfriend Is a Gal"
       },
       {
+        "lang": "de",
+        "type": "official",
+        "text": "My First Girlfriend Is a Gal"
+      },
+      {
         "lang": "ru",
         "type": "official",
         "text": "Моя первая модница"
@@ -378038,13 +378043,13 @@
         "text": "Nambaka (2017)"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Nanbaka (2017)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Nanbaka (2017)"
       },
       {
@@ -466844,11 +466849,6 @@
     "titles": [
       {
         "lang": "x-jat",
-        "type": "short",
-        "text": "pm ona: poketoon"
-      },
-      {
-        "lang": "x-jat",
         "type": "main",
         "text": "PokeToon"
       },
@@ -548933,6 +548933,11 @@
         "text": "Tales of Wedding Rings Season 2"
       },
       {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "婚戒物語 第二季"
+      },
+      {
         "lang": "zh-Hans",
         "type": "official",
         "text": "婚戒物语 第二季"
@@ -566923,6 +566928,11 @@
     "aid": "19167",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Green Yuri"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Ki ni Natteru Hito ga Otoko ja Nakatta"
@@ -578987,6 +578997,11 @@
   {
     "aid": "19671",
     "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Apothecary Diaries S4"
+      },
       {
         "lang": "pt",
         "type": "official",
@@ -597010,17 +597025,17 @@
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Gekijouban Spy x Family"
+        "text": "Spy x Family the Movie 2"
       },
       {
         "lang": "en",
         "type": "syn",
-        "text": "Spy x Family the Movie"
+        "text": "Spy x Family the Movie 2"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "劇場版 SPY×FAMILY"
+        "text": "SPY×FAMILY THE MOVIE 2"
       }
     ]
   },
@@ -598403,13 +598418,13 @@
     "aid": "20605",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Black Night Parade"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Black Night Parade"
       },
       {
@@ -598516,21 +598531,6 @@
         "lang": "ja",
         "type": "official",
         "text": "春の嵐とモンスター"
-      }
-    ]
-  },
-  {
-    "aid": "20611",
-    "titles": [
-      {
-        "lang": "en",
-        "type": "main",
-        "text": "Dreamland (2026)"
-      },
-      {
-        "lang": "ja",
-        "type": "official",
-        "text": "ドリームランド"
       }
     ]
   },
@@ -598711,6 +598711,136 @@
         "lang": "ja",
         "type": "official",
         "text": "ボトルジョージ"
+      }
+    ]
+  },
+  {
+    "aid": "20623",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Akari the Final Boss Girl"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Last Boss Shoujo Akari: Watashi Yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ラスボス少女アカリ~ワタシより強いやつに会いに現代に行く~"
+      }
+    ]
+  },
+  {
+    "aid": "20624",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Gekijouban Boku no Hero Academia"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "My Hero Academia the Movie"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "劇場版 僕のヒーローアカデミア"
+      }
+    ]
+  },
+  {
+    "aid": "20625",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Suieibu Kanojo ha Kashidashicyuu"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "水泳部カノジョは貸出中"
+      }
+    ]
+  },
+  {
+    "aid": "20626",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Ao Ashi Season 2 (2027)"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Aoashi Season 2 (2027)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "アオアシ Season2 (2027)"
+      }
+    ]
+  },
+  {
+    "aid": "20627",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Dan Da Dan the Movie"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Gekijouban Dan Da Dan"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "劇場版ダンダダン"
+      }
+    ]
+  },
+  {
+    "aid": "20628",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Katekyou Hitman Reborn! (Shin Project)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "家庭教師ヒットマンREBORN! (新プロジェクト)"
+      }
+    ]
+  },
+  {
+    "aid": "20630",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Tank Chair Season 2"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "TANK CHAIR SEASON2"
+      },
+      {
+        "lang": "ja",
+        "type": "card",
+        "text": "TANK CHAIR-戦車椅子- SEASON2"
       }
     ]
   }
