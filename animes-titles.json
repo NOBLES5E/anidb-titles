@@ -498278,9 +498278,19 @@
     "aid": "16866",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Peculiar Kin"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Shenmi Shijie Lixian Ji"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Yugo Lala"
       },
       {
         "lang": "zh",
@@ -498293,9 +498303,19 @@
     "aid": "16867",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Peculiar Kin 2"
+      },
+      {
         "lang": "x-zht",
         "type": "main",
         "text": "Shenmi Shijie Lixian Ji 2"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Yugo Lala 2"
       },
       {
         "lang": "zh",
@@ -498308,9 +498328,19 @@
     "aid": "16868",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Peculiar Kin 3"
+      },
+      {
         "lang": "x-zht",
         "type": "main",
         "text": "Shenmi Shijie Lixian Ji 3"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Yugo Lala 3"
       },
       {
         "lang": "zh",
@@ -498323,9 +498353,19 @@
     "aid": "16869",
     "titles": [
       {
+        "lang": "en",
+        "type": "syn",
+        "text": "Peculiar Kin 4"
+      },
+      {
         "lang": "x-zht",
         "type": "main",
         "text": "Shenmi Shijie Lixian Ji 4"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Yugo Lala 4"
       },
       {
         "lang": "zh",
@@ -499148,13 +499188,13 @@
     "aid": "16915",
     "titles": [
       {
-        "lang": "pl",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "syn",
         "text": "Mob Psycho 100 (2022)"
       },
       {
-        "lang": "x-jat",
-        "type": "syn",
+        "lang": "pl",
+        "type": "official",
         "text": "Mob Psycho 100 (2022)"
       },
       {
@@ -499713,13 +499753,13 @@
         "text": "Sora Iro Utility"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Sorairo Utility"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Sorairo Utility"
       },
       {
@@ -499748,14 +499788,14 @@
         "text": "Isekai Shoukan wa Nidome Desu"
       },
       {
-        "lang": "x-jat",
-        "type": "short",
-        "text": "Isenido"
-      },
-      {
         "lang": "x-unk",
         "type": "syn",
         "text": "isenido"
+      },
+      {
+        "lang": "x-jat",
+        "type": "short",
+        "text": "Isenido"
       },
       {
         "lang": "fr",
@@ -543279,7 +543319,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Transcending the Nine Heavens"
       },
       {
@@ -597580,6 +597620,11 @@
       {
         "lang": "en",
         "type": "syn",
+        "text": "Battle Through the Heavens Movie Duel of the Two Dou Emperors"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
         "text": "Battle Through the Heavens Movie: Battle of the Two Emperors"
       },
       {
@@ -598418,13 +598463,13 @@
     "aid": "20605",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Black Night Parade"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Black Night Parade"
       },
       {
@@ -598841,6 +598886,36 @@
         "lang": "ja",
         "type": "card",
         "text": "TANK CHAIR-戦車椅子- SEASON2"
+      }
+    ]
+  },
+  {
+    "aid": "20631",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita no ni Doushite Kou Natta"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～"
+      }
+    ]
+  },
+  {
+    "aid": "20632",
+    "titles": [
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "「Fate/Grand Order」11th Anniversary Movie -Cosmos in the Lostbelt-"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Fate/Grand Order 11th Anniversary Movie: Cosmos in the Lostbelt"
       }
     ]
   }
