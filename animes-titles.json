@@ -405100,7 +405100,7 @@
       {
         "lang": "fr",
         "type": "official",
-        "text": "Le Garçon et le Héron"
+        "text": "Le garçon et le héron"
       },
       {
         "lang": "pt-BR",
@@ -405128,17 +405128,7 @@
         "text": "Pojken och hägern"
       },
       {
-        "lang": "en",
-        "type": "official",
-        "text": "The Boy and the Heron"
-      },
-      {
-        "lang": "my",
-        "type": "official",
-        "text": "The Boy and the Heron"
-      },
-      {
-        "lang": "nl",
+        "lang": "tl",
         "type": "official",
         "text": "The Boy and the Heron"
       },
@@ -405148,7 +405138,17 @@
         "text": "The Boy and the Heron"
       },
       {
-        "lang": "tl",
+        "lang": "nl",
+        "type": "official",
+        "text": "The Boy and the Heron"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "The Boy and the Heron"
+      },
+      {
+        "lang": "my",
         "type": "official",
         "text": "The Boy and the Heron"
       },
@@ -416313,7 +416313,7 @@
         "text": "SAGA VINLAND"
       },
       {
-        "lang": "en",
+        "lang": "fr",
         "type": "official",
         "text": "Vinland Saga"
       },
@@ -416325,6 +416325,11 @@
       {
         "lang": "es",
         "type": "syn",
+        "text": "Vinland Saga"
+      },
+      {
+        "lang": "en",
+        "type": "official",
         "text": "Vinland Saga"
       },
       {
@@ -416398,13 +416403,18 @@
     "aid": "13946",
     "titles": [
       {
+        "lang": "fr",
+        "type": "official",
+        "text": "Dororo"
+      },
+      {
         "lang": "it",
         "type": "official",
         "text": "Dororo"
       },
       {
-        "lang": "es-419",
-        "type": "official",
+        "lang": "tr",
+        "type": "syn",
         "text": "Dororo (2019)"
       },
       {
@@ -416413,12 +416423,12 @@
         "text": "Dororo (2019)"
       },
       {
-        "lang": "tr",
-        "type": "syn",
+        "lang": "en",
+        "type": "official",
         "text": "Dororo (2019)"
       },
       {
-        "lang": "en",
+        "lang": "es-419",
         "type": "official",
         "text": "Dororo (2019)"
       },
@@ -416468,6 +416478,11 @@
     "aid": "13947",
     "titles": [
       {
+        "lang": "fr",
+        "type": "official",
+        "text": "Pet"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Pet"
@@ -416498,6 +416513,11 @@
     "aid": "13948",
     "titles": [
       {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Babylon"
+      },
+      {
         "lang": "fr",
         "type": "official",
         "text": "Babylon"
@@ -416508,22 +416528,17 @@
         "text": "BABYLON"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Babylon"
-      },
-      {
         "lang": "en",
         "type": "official",
         "text": "Babylon"
       },
       {
-        "lang": "ru",
+        "lang": "uk",
         "type": "syn",
         "text": "Вавилон"
       },
       {
-        "lang": "uk",
+        "lang": "ru",
         "type": "syn",
         "text": "Вавилон"
       },
@@ -479193,6 +479208,11 @@
     "aid": "16069",
     "titles": [
       {
+        "lang": "fr",
+        "type": "official",
+        "text": "In the Land of Leadale"
+      },
+      {
         "lang": "de",
         "type": "official",
         "text": "In the Land of Leadale"
@@ -500898,12 +500918,12 @@
     "aid": "16971",
     "titles": [
       {
-        "lang": "en",
+        "lang": "fr",
         "type": "official",
         "text": "Call of the Night"
       },
       {
-        "lang": "fr",
+        "lang": "en",
         "type": "official",
         "text": "Call of the Night"
       },
@@ -500911,6 +500931,11 @@
         "lang": "it",
         "type": "official",
         "text": "Call of the Night - Il richiamo della notte"
+      },
+      {
+        "lang": "en",
+        "type": "short",
+        "text": "COTN"
       },
       {
         "lang": "x-jat",
@@ -598916,6 +598941,21 @@
         "lang": "x-jat",
         "type": "main",
         "text": "Fate/Grand Order 11th Anniversary Movie: Cosmos in the Lostbelt"
+      }
+    ]
+  },
+  {
+    "aid": "20633",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Mukuchi de Bakunyuu na Neko-kei Osananajimi ga Ura de wa Hatsujou Dosukebe Mode de Ore ni Natsuite Kurunda ga!?"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "無口で爆乳な猫系幼馴染が裏では発情ドスケベモードで俺に懐いてくるんだが!?"
       }
     ]
   }
