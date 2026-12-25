@@ -552563,6 +552563,11 @@
         "text": "SPY×FAMILY 間諜家家酒 Season 3"
       },
       {
+        "lang": "en",
+        "type": "short",
+        "text": "sxf s3"
+      },
+      {
         "lang": "uk",
         "type": "official",
         "text": "Сім’я шпигуна (2025)"
@@ -559173,7 +559178,17 @@
         "text": "Frieren - Oltre la fine del viaggio (2026)"
       },
       {
+        "lang": "fr",
+        "type": "official",
+        "text": "Frieren (2026)"
+      },
+      {
         "lang": "en",
+        "type": "syn",
+        "text": "Frieren 2"
+      },
+      {
+        "lang": "fr",
         "type": "syn",
         "text": "Frieren 2"
       },
@@ -559181,6 +559196,11 @@
         "lang": "pt",
         "type": "official",
         "text": "Frieren e a Jornada para o Além (2026)"
+      },
+      {
+        "lang": "fr",
+        "type": "syn",
+        "text": "Frieren Saison 2"
       },
       {
         "lang": "en",
@@ -573548,12 +573568,12 @@
         "text": "Diários de uma Apotecária (2026)"
       },
       {
-        "lang": "pt",
+        "lang": "pt-BR",
         "type": "syn",
         "text": "Diários de uma Apotecária S3"
       },
       {
-        "lang": "pt-BR",
+        "lang": "pt",
         "type": "syn",
         "text": "Diários de uma Apotecária S3"
       },
@@ -573561,6 +573581,16 @@
         "lang": "x-jat",
         "type": "main",
         "text": "Kusuriya no Hitorigoto (2026)"
+      },
+      {
+        "lang": "fr",
+        "type": "official",
+        "text": "Les Carnets de l`Apothicaire (2026)"
+      },
+      {
+        "lang": "fr",
+        "type": "syn",
+        "text": "Les Carnets de l`Apothicaire Saison 3"
       },
       {
         "lang": "es",
