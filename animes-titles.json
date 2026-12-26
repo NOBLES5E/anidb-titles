@@ -335863,6 +335863,11 @@
         "text": "AoT2"
       },
       {
+        "lang": "pl",
+        "type": "official",
+        "text": "Atak Tytanów Sezon 2"
+      },
+      {
         "lang": "es",
         "type": "official",
         "text": "Ataque A Los Titanes Temporada 2"
@@ -566850,17 +566855,17 @@
       {
         "lang": "en",
         "type": "syn",
-        "text": "A Certain Scientific Railgun 4"
+        "text": "A Certain Scientific Railgun F"
       },
       {
         "lang": "x-jat",
         "type": "main",
-        "text": "Toaru Kagaku no Railgun 4"
+        "text": "Toaru Kagaku no Railgun F"
       },
       {
         "lang": "ja",
         "type": "official",
-        "text": "とある科学の超電磁砲 4"
+        "text": "とある科学の超電磁砲F"
       }
     ]
   },
@@ -573596,6 +573601,11 @@
         "lang": "es",
         "type": "official",
         "text": "Los diarios de la boticaria Temporada 3"
+      },
+      {
+        "lang": "x-unk",
+        "type": "syn",
+        "text": "Maomao3"
       },
       {
         "lang": "en",
@@ -584148,7 +584158,7 @@
         "text": "The Great Ruler S2"
       },
       {
-        "lang": "x-zht",
+        "lang": "zh-Hans",
         "type": "syn",
         "text": "大主宰 年番2"
       },
@@ -584158,7 +584168,7 @@
         "text": "大主宰 第二季"
       },
       {
-        "lang": "x-zht",
+        "lang": "zh-Hans",
         "type": "syn",
         "text": "大主宰2"
       },
@@ -599081,6 +599091,106 @@
         "lang": "ja",
         "type": "official",
         "text": "転生したらスライムだった件 第4期 (2028)"
+      }
+    ]
+  },
+  {
+    "aid": "20639",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Da Zhu Zai Nian Fan 3"
+      },
+      {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Da Zhuzai (2023) 3rd Season"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Da Zhuzai 3D 3rd Season"
+      },
+      {
+        "lang": "x-zht",
+        "type": "syn",
+        "text": "Da Zhuzai: Nian Fan 3"
+      },
+      {
+        "lang": "en",
+        "type": "short",
+        "text": "TGR 3"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "The Great Ruler 3"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Great Ruler 3rd Season"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Great Ruler S3"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "大主宰 年番3"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "大主宰 第三季"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "大主宰3"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "大主宰年番3"
+      }
+    ]
+  },
+  {
+    "aid": "20640",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Hibiku Kokoro no Yume"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "響く心の夢"
+      }
+    ]
+  },
+  {
+    "aid": "20641",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Firefly Wedding (2027)"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Hotaru no Yomeiri (2027)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ホタルの嫁入り (2027)"
       }
     ]
   }
