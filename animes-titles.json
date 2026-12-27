@@ -599193,5 +599193,75 @@
         "text": "ホタルの嫁入り (2027)"
       }
     ]
+  },
+  {
+    "aid": "20642",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Guimi Zhi Zhu: Wu Mian Ren Pian"
+      },
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Lord of Mysteries Season 2"
+      }
+    ]
+  },
+  {
+    "aid": "20643",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "New Glass: The Movie"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "New Glass: The Movie"
+      }
+    ]
+  },
+  {
+    "aid": "20644",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Black Clover Final Season"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Black Clover Final Season"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "ブラッククローバー Final Season"
+      }
+    ]
+  },
+  {
+    "aid": "20645",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "A Tale of the Secret Saint 2"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu 2"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "転生した大聖女は, 聖女であることをひた隠す 2"
+      }
+    ]
   }
 ]
