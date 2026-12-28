@@ -576313,6 +576313,11 @@
         "text": "Meitantei Conan: Highway no Datenshi"
       },
       {
+        "lang": "zh-Hant",
+        "type": "official",
+        "text": "名偵探柯南：高速公路的墮天使"
+      },
+      {
         "lang": "ja",
         "type": "official",
         "text": "名探偵コナン ハイウェイの堕天使"
@@ -582498,11 +582503,6 @@
         "text": "Full Clearing Another World Under a Goddess with Zero Believers"
       },
       {
-        "lang": "ja",
-        "type": "syn",
-        "text": "Shinja Zero"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
@@ -582623,14 +582623,14 @@
     "aid": "19828",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Zero Rise"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "ZERO RISE"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Zero Rise"
       }
     ]
   },
@@ -582828,12 +582828,12 @@
         "text": "Dogulwang"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Tomb Raider King"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Tomb Raider King"
       },
@@ -583043,14 +583043,14 @@
         "text": "The World Is Dancing"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "The World Is Dancing"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "THE WORLD IS DANCING"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "The World Is Dancing"
       },
       {
         "lang": "zh-Hant",
@@ -583258,13 +583258,13 @@
         "text": "Dragon Ball Super - Beerus"
       },
       {
-        "lang": "de",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Dragon Ball Super: Beerus"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "de",
+        "type": "official",
         "text": "Dragon Ball Super: Beerus"
       },
       {
@@ -583608,12 +583608,12 @@
     "aid": "19873",
     "titles": [
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Chainsmoker Cat"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Chainsmoker Cat"
       },
@@ -583838,12 +583838,12 @@
         "text": "The Exiled Cheating Magician Enjoys an Unrestrained Second Life. I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
       },
@@ -595808,6 +595808,11 @@
     "aid": "20463",
     "titles": [
       {
+        "lang": "fr",
+        "type": "syn",
+        "text": "Welcome to Yu-hachi`s House!"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Yuu-san Chi! from Yuu-hachi"
@@ -596853,13 +596858,13 @@
     "aid": "20521",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Spirit Circle"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Spirit Circle"
       },
       {
@@ -597083,14 +597088,14 @@
     "aid": "20534",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Paradox Live the Movie"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "Paradox Live THE MOVIE"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Paradox Live the Movie"
       }
     ]
   },
@@ -597098,13 +597103,13 @@
     "aid": "20535",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Spy x Family (2027)"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Spy x Family (2027)"
       },
       {
@@ -599261,6 +599266,76 @@
         "lang": "ja",
         "type": "official",
         "text": "転生した大聖女は, 聖女であることをひた隠す 2"
+      }
+    ]
+  },
+  {
+    "aid": "20646",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Absolute Resonance"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Wan Xiang Zhi Wang"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "万相之王"
+      }
+    ]
+  },
+  {
+    "aid": "20647",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Ao no Hako Season 3"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Blue Box Season 3"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "アオのハコ Season3"
+      }
+    ]
+  },
+  {
+    "aid": "20648",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Chou Kaguya Meshi!"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "超かぐやメシ!"
+      }
+    ]
+  },
+  {
+    "aid": "20649",
+    "titles": [
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "San Ti Duanpian Ji: Pingxing Zhi Jing"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "三体短篇集：平行之境"
       }
     ]
   }
