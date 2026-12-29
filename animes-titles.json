@@ -598481,6 +598481,11 @@
         "lang": "x-jat",
         "type": "main",
         "text": "Karada ni Ii Otoko"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "カラダにイイ男"
       }
     ]
   },
@@ -598533,13 +598538,13 @@
     "aid": "20605",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Black Night Parade"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Black Night Parade"
       },
       {
@@ -599333,9 +599338,29 @@
         "text": "San Ti Duanpian Ji: Pingxing Zhi Jing"
       },
       {
+        "lang": "en",
+        "type": "official",
+        "text": "Three-Body Animated Anthology: Parallel Realms"
+      },
+      {
         "lang": "zh-Hans",
         "type": "official",
         "text": "三体短篇集：平行之境"
+      }
+    ]
+  },
+  {
+    "aid": "20650",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Next Gridman Project"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "NEXT GRIDMAN PROJECT"
       }
     ]
   }
