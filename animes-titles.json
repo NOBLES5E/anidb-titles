@@ -528003,6 +528003,11 @@
         "text": "Bereinkarnasi Malah Menjadi Slime: Mimpi Coleus"
       },
       {
+        "lang": "fr",
+        "type": "official",
+        "text": "Moi, quand je me réincarne en Slime : Le rêve de Coléus"
+      },
+      {
         "lang": "x-jat",
         "type": "main",
         "text": "Tensei Shitara Slime Datta Ken: Coleus no Yume"
@@ -599223,13 +599228,13 @@
     "aid": "20643",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "New Glass: The Movie"
       },
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "New Glass: The Movie"
       }
     ]
@@ -599238,13 +599243,13 @@
     "aid": "20644",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Black Clover Final Season"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Black Clover Final Season"
       },
       {
@@ -599361,6 +599366,21 @@
         "lang": "ja",
         "type": "official",
         "text": "NEXT GRIDMAN PROJECT"
+      }
+    ]
+  },
+  {
+    "aid": "20651",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "DemVAMPS"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "デヴァンプス"
       }
     ]
   }
