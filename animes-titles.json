@@ -569120,6 +569120,11 @@
       {
         "lang": "zh-Hans",
         "type": "official",
+        "text": "第一序列 2"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "syn",
         "text": "第一序列 第二季"
       }
     ]
