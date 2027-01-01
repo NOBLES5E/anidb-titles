@@ -524178,6 +524178,11 @@
     "aid": "17753",
     "titles": [
       {
+        "lang": "pl",
+        "type": "official",
+        "text": "Barwy dźwięków"
+      },
+      {
         "lang": "es-CA",
         "type": "official",
         "text": "El teu color"
@@ -542621,6 +542626,11 @@
         "lang": "ja",
         "type": "official",
         "text": "帰還者の魔法は特別です (2026)"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "重生者的魔法一定要特別 第二季"
       },
       {
         "lang": "zh-Hant",
@@ -581598,6 +581608,11 @@
         "text": "野生のラスボスが現れた! (2026)"
       },
       {
+        "lang": "zh-Hans",
+        "type": "syn",
+        "text": "野生的大魔王出现了！ 第二季"
+      },
+      {
         "lang": "zh-Hant",
         "type": "syn",
         "text": "野生的大魔王出現了！第2季"
@@ -581628,13 +581643,13 @@
     "aid": "19779",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Gachiakuta (2027)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Gachiakuta (2027)"
       },
       {
@@ -581708,12 +581723,12 @@
     "aid": "19782",
     "titles": [
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Kaiju Girl Caramelise"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Kaiju Girl Caramelise"
       },
@@ -583251,6 +583266,11 @@
         "lang": "ja",
         "type": "official",
         "text": "マウスカーソルで現実を操作できるようになったので, 女の子をいっぱいクリックしまーす"
+      },
+      {
+        "lang": "ja",
+        "type": "syn",
+        "text": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす"
       },
       {
         "lang": "zh-Hant",
@@ -584964,7 +584984,17 @@
       },
       {
         "lang": "ja",
+        "type": "syn",
+        "text": "同じゼミの染谷さんがAV女優だった話。"
+      },
+      {
+        "lang": "ja",
         "type": "official",
+        "text": "同じゼミの染谷さんがセクシー女優だった話."
+      },
+      {
+        "lang": "ja",
+        "type": "syn",
         "text": "同じゼミの染谷さんがセクシー女優だった話。"
       }
     ]
@@ -595163,6 +595193,11 @@
         "text": "傷だらけ聖女より報復をこめて Season2"
       },
       {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "黑化吧！圣女大人 第二季"
+      },
+      {
         "lang": "zh-Hant",
         "type": "official",
         "text": "黑化吧！聖女大人 第二季"
@@ -599233,13 +599268,13 @@
     "aid": "20643",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "New Glass: The Movie"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "New Glass: The Movie"
       }
     ]
@@ -599248,13 +599283,13 @@
     "aid": "20644",
     "titles": [
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Black Clover Final Season"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "syn",
         "text": "Black Clover Final Season"
       },
       {
@@ -599363,14 +599398,14 @@
     "aid": "20650",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Next Gridman Project"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "NEXT GRIDMAN PROJECT"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Next Gridman Project"
       }
     ]
   },
@@ -599386,6 +599421,61 @@
         "lang": "ja",
         "type": "official",
         "text": "デヴァンプス"
+      }
+    ]
+  },
+  {
+    "aid": "20652",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Legend of the Heroes and Immortals of Min Capital: Jinggu"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "Legends of Mindu`s Heroes and Immortals: Jinggu"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Mindu Xiaxian Zhuan: Jinggu"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Jinggu Story from the Legends of Min Capital’s Heroes and Immortals"
+      },
+      {
+        "lang": "en",
+        "type": "syn",
+        "text": "The Legend of Jinggu, the Immortal Heroine of Mindu"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "闽都侠仙传之靖姑"
+      }
+    ]
+  },
+  {
+    "aid": "20653",
+    "titles": [
+      {
+        "lang": "en",
+        "type": "official",
+        "text": "Star Gate"
+      },
+      {
+        "lang": "x-zht",
+        "type": "main",
+        "text": "Xing Men"
+      },
+      {
+        "lang": "zh-Hans",
+        "type": "official",
+        "text": "星门"
       }
     ]
   }
