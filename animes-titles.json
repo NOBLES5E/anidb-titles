@@ -425118,14 +425118,19 @@
     "aid": "14236",
     "titles": [
       {
+        "lang": "es",
+        "type": "official",
+        "text": "Destellos del mañana"
+      },
+      {
         "lang": "es-419",
         "type": "official",
         "text": "Destellos del mañana"
       },
       {
-        "lang": "es",
+        "lang": "fr",
         "type": "official",
-        "text": "Destellos del mañana"
+        "text": "Étincelles de demain"
       },
       {
         "lang": "x-jat",
@@ -425138,13 +425143,13 @@
         "text": "Nijuuseiki Denki Mokuroku: Eureka Evrika"
       },
       {
-        "lang": "en",
-        "type": "syn",
+        "lang": "de",
+        "type": "official",
         "text": "Sparks of Tomorrow"
       },
       {
-        "lang": "de",
-        "type": "official",
+        "lang": "en",
+        "type": "syn",
         "text": "Sparks of Tomorrow"
       },
       {
@@ -425633,12 +425638,12 @@
         "text": "五等分の花嫁"
       },
       {
-        "lang": "zh-Hant",
+        "lang": "zh-Hans",
         "type": "official",
         "text": "五等分的新娘"
       },
       {
-        "lang": "zh-Hans",
+        "lang": "zh-Hant",
         "type": "official",
         "text": "五等分的新娘"
       }
@@ -426488,12 +426493,12 @@
         "text": "Killer Seven"
       },
       {
-        "lang": "en",
+        "lang": "pl",
         "type": "official",
         "text": "Scissor Seven"
       },
       {
-        "lang": "pl",
+        "lang": "en",
         "type": "official",
         "text": "Scissor Seven"
       },
@@ -426593,11 +426598,6 @@
         "text": "Sacks&Guns!!"
       },
       {
-        "lang": "ja",
-        "type": "official",
-        "text": "SAKUGAN"
-      },
-      {
         "lang": "x-jat",
         "type": "main",
         "text": "Sakugan"
@@ -426606,6 +426606,11 @@
         "lang": "en",
         "type": "official",
         "text": "Sakugan"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "SAKUGAN"
       },
       {
         "lang": "x-jat",
@@ -426638,13 +426643,13 @@
     "aid": "14292",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "ARP Backstage Pass"
       },
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "ARP Backstage Pass"
       },
       {
@@ -428778,13 +428783,13 @@
     "aid": "14390",
     "titles": [
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Joshi Kausei"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Joshi Kausei"
       },
       {
@@ -429038,13 +429043,13 @@
         "text": "Azur Lane"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Azur Lane the Animation"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Azur Lane the Animation"
       },
       {
@@ -429133,12 +429138,12 @@
         "text": "BGS Movie"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Rascal Does Not Dream of a Dreaming Girl"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Rascal Does Not Dream of a Dreaming Girl"
       },
@@ -429188,13 +429193,13 @@
         "text": "STAND MY HEROES PIECE OF TRUTH"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Stand My Heroes: Piece of Truth"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Stand My Heroes: Piece of Truth"
       },
       {
@@ -429898,12 +429903,12 @@
         "text": "ikki ova 3"
       },
       {
-        "lang": "de",
+        "lang": "en",
         "type": "official",
         "text": "Ikki Tousen: Western Wolves"
       },
       {
-        "lang": "en",
+        "lang": "de",
         "type": "official",
         "text": "Ikki Tousen: Western Wolves"
       },
@@ -429948,13 +429953,13 @@
         "text": "p5a special 2"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Persona 5 the Animation (2018)"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Persona 5 the Animation (2018)"
       },
       {
@@ -430028,13 +430033,13 @@
     "aid": "14426",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "en",
+        "type": "official",
         "text": "Shikizakura"
       },
       {
-        "lang": "en",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "Shikizakura"
       },
       {
@@ -574859,7 +574864,7 @@
       },
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Hirayasumi"
       },
       {
@@ -575869,7 +575874,7 @@
     "titles": [
       {
         "lang": "en",
-        "type": "syn",
+        "type": "official",
         "text": "Bride of the Barrier Master"
       },
       {
@@ -589598,13 +589603,13 @@
     "aid": "20140",
     "titles": [
       {
-        "lang": "ja",
-        "type": "official",
+        "lang": "x-jat",
+        "type": "main",
         "text": "LONA"
       },
       {
-        "lang": "x-jat",
-        "type": "main",
+        "lang": "ja",
+        "type": "official",
         "text": "LONA"
       },
       {
@@ -592668,14 +592673,14 @@
     "aid": "20285",
     "titles": [
       {
-        "lang": "x-jat",
-        "type": "main",
-        "text": "Angry Rabbit"
-      },
-      {
         "lang": "ja",
         "type": "official",
         "text": "ANGRY RABBIT"
+      },
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Angry Rabbit"
       }
     ]
   },
@@ -599476,6 +599481,21 @@
         "lang": "zh-Hans",
         "type": "official",
         "text": "星门"
+      }
+    ]
+  },
+  {
+    "aid": "20654",
+    "titles": [
+      {
+        "lang": "x-jat",
+        "type": "main",
+        "text": "Atashinchi Next (2026)"
+      },
+      {
+        "lang": "ja",
+        "type": "official",
+        "text": "あたしンちNEXT (2026)"
       }
     ]
   }
